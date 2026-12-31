@@ -1,0 +1,1625 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>
+      Lough Neagh Water Quality (1990–2026): A Synthesis of Public Environmental
+      Data
+    </title>
+    <meta
+      name="description"
+      content="A reproducible synthesis of 16 official public environmental data domains (207 files, 1970–2026) examining tributary phosphorus loading, structural breaks, spatial planning, subsidies, and modelled recovery trajectories for Lough Neagh, Northern Ireland."
+    />
+    <meta name="author" content="Dr Dermot Kerr" />
+    <meta name="referrer" content="no-referrer" />
+    <style>
+      :root {
+        --bg: #f8faf9;
+        --surface: #ffffff;
+        --ink: #162226;
+        --muted: #4b5d64;
+        --border: #dce4e6;
+        --navy: #0e3446;
+        --teal: #17696d;
+        --teal-soft: #eaf4f4;
+        --accent: #b83a2d;
+        --accent-soft: #fdf1ef;
+        --amber: #9b6414;
+        --amber-soft: #fcf6ea;
+        --max-w: 820px;
+        --wide-w: 1060px;
+        --serif:
+          Georgia, "Iowan Old Style", "Palatino Linotype", "Book Antiqua",
+          Palatino, serif;
+        --sans:
+          -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica,
+          Arial, sans-serif;
+        --mono:
+          ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: var(--sans);
+        line-height: 1.72;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      body {
+        margin: 0;
+        padding: 0;
+      }
+
+      #progress-bar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        height: 3px;
+        width: 0%;
+        background: linear-gradient(90deg, var(--teal), var(--accent));
+        z-index: 1000;
+        transition: width 0.1s linear;
+      }
+
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 900;
+        background: rgba(14, 52, 70, 0.96);
+        backdrop-filter: blur(8px);
+        border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+        color: #ffffff;
+      }
+
+      .topbar-inner {
+        max-width: var(--wide-w);
+        margin: 0 auto;
+        padding: 0.7rem 1.25rem;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        flex-wrap: wrap;
+      }
+
+      .brand {
+        font-weight: 700;
+        font-size: 0.92rem;
+        letter-spacing: 0.04em;
+        text-transform: uppercase;
+        color: #ffffff;
+        text-decoration: none;
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 1.15rem;
+        flex-wrap: wrap;
+        font-size: 0.86rem;
+      }
+
+      .nav-links a {
+        color: #cfe3e8;
+        text-decoration: none;
+      }
+
+      .nav-links a:hover {
+        color: #ffffff;
+        text-decoration: underline;
+      }
+
+      .hero {
+        background: linear-gradient(
+          155deg,
+          #0b2836 0%,
+          #114357 58%,
+          #165e61 100%
+        );
+        color: #ffffff;
+        padding: 3.8rem 1.25rem 3.4rem;
+        border-bottom: 4px solid var(--accent);
+      }
+
+      .hero-inner {
+        max-width: var(--max-w);
+        margin: 0 auto;
+      }
+
+      .eyebrow {
+        display: inline-block;
+        font-size: 0.78rem;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #a7e4df;
+        background: rgba(255, 255, 255, 0.1);
+        padding: 0.25rem 0.7rem;
+        border-radius: 999px;
+        margin-bottom: 1rem;
+      }
+
+      .hero h1 {
+        font-family: var(--serif);
+        font-size: clamp(1.95rem, 4.2vw, 2.95rem);
+        line-height: 1.18;
+        margin: 0 0 1rem;
+        font-weight: 700;
+      }
+
+      .hero-lead {
+        font-size: clamp(1.04rem, 1.8vw, 1.18rem);
+        color: #d9ecef;
+        margin: 0 0 1.5rem;
+        max-width: 720px;
+      }
+
+      .hero-meta {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.7rem 1.4rem;
+        font-size: 0.88rem;
+        color: #b7d8de;
+        margin-bottom: 1.7rem;
+      }
+
+      .hero-meta a {
+        color: #ffffff;
+        text-decoration: underline;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        padding: 0.65rem 1.15rem;
+        border-radius: 6px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        text-decoration: none;
+        transition:
+          transform 0.12s ease,
+          background 0.15s ease;
+      }
+
+      .btn:hover {
+        transform: translateY(-1px);
+      }
+
+      .btn-primary {
+        background: #ffffff;
+        color: var(--navy);
+      }
+
+      .btn-primary:hover {
+        background: #eaf4f4;
+      }
+
+      .btn-secondary {
+        background: rgba(255, 255, 255, 0.14);
+        color: #ffffff;
+        border: 1px solid rgba(255, 255, 255, 0.34);
+      }
+
+      .btn-secondary:hover {
+        background: rgba(255, 255, 255, 0.24);
+      }
+
+      .kpi-band {
+        max-width: var(--wide-w);
+        margin: -1.8rem auto 2.5rem;
+        padding: 0 1.25rem;
+        position: relative;
+        z-index: 10;
+      }
+
+      .kpi-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 0.9rem;
+      }
+
+      @media (max-width: 720px) {
+        .kpi-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 480px) {
+        .kpi-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .kpi-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-top: 3px solid var(--teal);
+        border-radius: 8px;
+        padding: 1rem 1.05rem;
+        box-shadow: 0 4px 16px rgba(14, 52, 70, 0.06);
+      }
+
+      .kpi-card.alert {
+        border-top-color: var(--accent);
+      }
+
+      .kpi-value {
+        font-family: var(--serif);
+        font-size: 1.65rem;
+        font-weight: 700;
+        line-height: 1.15;
+        color: var(--navy);
+        margin-bottom: 0.3rem;
+      }
+
+      .kpi-card.alert .kpi-value {
+        color: var(--accent);
+      }
+
+      .kpi-label {
+        font-size: 0.82rem;
+        line-height: 1.4;
+        color: var(--muted);
+      }
+
+      main {
+        max-width: var(--max-w);
+        margin: 0 auto;
+        padding: 0 1.25rem 4rem;
+      }
+
+      h2 {
+        font-family: var(--serif);
+        font-size: clamp(1.45rem, 2.7vw, 1.85rem);
+        line-height: 1.25;
+        color: var(--navy);
+        margin: 3rem 0 1rem;
+        padding-bottom: 0.45rem;
+        border-bottom: 2px solid var(--border);
+        scroll-margin-top: 4.5rem;
+      }
+
+      p {
+        margin: 0 0 1.1rem;
+        font-size: 1.04rem;
+      }
+
+      ul,
+      ol {
+        margin: 0 0 1.25rem;
+        padding-left: 1.4rem;
+      }
+
+      li {
+        margin-bottom: 0.55rem;
+        font-size: 1.02rem;
+      }
+
+      main strong {
+        color: #0f1e24;
+      }
+      .hero strong,
+      footer strong {
+        color: #ffffff;
+      }
+      a {
+        color: var(--teal);
+      }
+
+      code {
+        font-family: var(--mono);
+        font-size: 0.88em;
+        background: #edf3f4;
+        padding: 0.12rem 0.38rem;
+        border-radius: 4px;
+        color: var(--navy);
+      }
+
+      .callout {
+        background: var(--teal-soft);
+        border-left: 4px solid var(--teal);
+        border-radius: 0 8px 8px 0;
+        padding: 1.15rem 1.35rem;
+        margin: 1.6rem 0;
+      }
+
+      .callout.warning {
+        background: var(--accent-soft);
+        border-left-color: var(--accent);
+      }
+
+      .callout.note {
+        background: var(--amber-soft);
+        border-left-color: var(--amber);
+      }
+
+      .callout-title {
+        font-weight: 700;
+        font-size: 0.9rem;
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+        margin-bottom: 0.45rem;
+        color: var(--navy);
+      }
+
+      .callout.warning .callout-title {
+        color: var(--accent);
+      }
+      .callout.note .callout-title {
+        color: var(--amber);
+      }
+
+      .callout p:last-child,
+      .callout ul:last-child {
+        margin-bottom: 0;
+      }
+
+      .table-wrap {
+        overflow-x: auto;
+        margin: 1.5rem 0 1.8rem;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        box-shadow: 0 2px 10px rgba(14, 52, 70, 0.04);
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 0.94rem;
+        text-align: left;
+      }
+
+      thead {
+        background: var(--navy);
+        color: #ffffff;
+      }
+
+      th {
+        padding: 0.78rem 0.9rem;
+        font-weight: 600;
+        white-space: nowrap;
+      }
+
+      td {
+        padding: 0.7rem 0.9rem;
+        border-bottom: 1px solid var(--border);
+        vertical-align: top;
+      }
+
+      tbody tr:nth-child(even) {
+        background: #f5f9f9;
+      }
+      tbody tr.highlight-row {
+        background: #fdf3f1;
+        font-weight: 600;
+      }
+      tbody tr.total-row {
+        background: #eaf2f4;
+        font-weight: 700;
+        border-top: 2px solid var(--navy);
+      }
+      tbody tr:last-child td {
+        border-bottom: none;
+      }
+
+      .num {
+        text-align: right;
+        font-variant-numeric: tabular-nums;
+        white-space: nowrap;
+      }
+
+      figure {
+        margin: 2rem -1rem;
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 1rem;
+        box-shadow: 0 4px 18px rgba(14, 52, 70, 0.05);
+      }
+
+      @media (max-width: 900px) {
+        figure {
+          margin: 1.8rem 0;
+          padding: 0.75rem;
+        }
+      }
+
+      figure img {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 6px;
+        cursor: zoom-in;
+      }
+
+      figcaption {
+        margin-top: 0.8rem;
+        font-size: 0.9rem;
+        line-height: 1.55;
+        color: var(--muted);
+      }
+
+      figcaption strong {
+        color: var(--navy);
+      }
+
+      .zoom-hint {
+        display: inline-block;
+        margin-left: 0.35rem;
+        font-size: 0.8rem;
+        color: var(--teal);
+        font-weight: 600;
+      }
+
+      .downloads-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1rem;
+        margin: 1.5rem 0 2rem;
+      }
+
+      @media (max-width: 600px) {
+        .downloads-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .dl-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        padding: 1.2rem;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        gap: 0.8rem;
+        box-shadow: 0 2px 10px rgba(14, 52, 70, 0.04);
+      }
+
+      .dl-tag {
+        display: inline-block;
+        font-size: 0.72rem;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.06em;
+        color: var(--teal);
+        background: var(--teal-soft);
+        padding: 0.18rem 0.55rem;
+        border-radius: 4px;
+        margin-bottom: 0.45rem;
+      }
+
+      .dl-card h3 {
+        margin: 0 0 0.4rem;
+        font-size: 1.05rem;
+        color: var(--navy);
+      }
+
+      .dl-card p {
+        font-size: 0.9rem;
+        color: var(--muted);
+        margin: 0;
+        line-height: 1.5;
+      }
+
+      .dl-btn {
+        display: inline-block;
+        text-align: center;
+        padding: 0.55rem 0.9rem;
+        border-radius: 6px;
+        background: var(--navy);
+        color: #ffffff;
+        text-decoration: none;
+        font-size: 0.88rem;
+        font-weight: 600;
+      }
+
+      .dl-btn:hover {
+        background: var(--teal);
+      }
+
+      footer {
+        background: #0e242c;
+        color: #b7ccd2;
+        padding: 2.4rem 1.25rem;
+        font-size: 0.88rem;
+        border-top: 3px solid var(--teal);
+      }
+
+      .footer-inner {
+        max-width: var(--max-w);
+        margin: 0 auto;
+      }
+
+      footer a {
+        color: #9ce0da;
+      }
+      footer p {
+        font-size: 0.88rem;
+        margin-bottom: 0.7rem;
+      }
+
+      .lightbox {
+        display: none;
+        position: fixed;
+        inset: 0;
+        background: rgba(10, 22, 28, 0.92);
+        z-index: 2000;
+        padding: 1.5rem;
+        align-items: center;
+        justify-content: center;
+        flex-direction: column;
+        cursor: zoom-out;
+      }
+
+      .lightbox.open {
+        display: flex;
+      }
+
+      .lightbox img {
+        max-width: 96vw;
+        max-height: 85vh;
+        border-radius: 6px;
+        background: #ffffff;
+        padding: 6px;
+      }
+
+      .lightbox-caption {
+        color: #d7e6ea;
+        font-size: 0.88rem;
+        max-width: 820px;
+        text-align: center;
+        margin-top: 0.85rem;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="progress-bar" aria-hidden="true"></div>
+
+    <nav class="topbar" aria-label="Main sections">
+      <div class="topbar-inner">
+        <a class="brand" href="#">Lough Neagh Water Quality Synthesis</a>
+        <div class="nav-links">
+          <a href="#summary">Summary</a>
+          <a href="#rivers">Tributaries</a>
+          <a href="#shift-2013">2013 Break</a>
+          <a href="#planning">Planning</a>
+          <a href="#money">Subsidies &amp; Enforcement</a>
+          <a href="#other-factors">Modifiers &amp; Impacts</a>
+          <a href="#recovery">Recovery Model</a>
+          <a href="#reports">Reports &amp; Code</a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+      <div class="hero-inner">
+        <span class="eyebrow"
+          >Working Preprint (Version 1.0) &middot; January 2027</span
+        >
+        <h1>
+          Lough Neagh Water Quality (1990&ndash;2026): A Synthesis of Public
+          Environmental Data
+        </h1>
+        <p class="hero-lead">
+          An open, reproducible synthesis of 16 official public data domains
+          (207 files, 4.13 GB, 1970&ndash;September 2026) examining catchment
+          phosphorus fluxes, post-2013 trend reversals, spatial planning
+          connectivity, fiscal incentives, and 50-year lake recovery
+          trajectories.
+        </p>
+        <div class="hero-meta">
+          <span><strong>Author:</strong> Dr Dermot Kerr</span>
+          <span><strong>Published:</strong> January 2027 (Version 1.0)</span>
+          <span
+            ><strong>Archive:</strong> 16 Public Data Domains (35 Output
+            Tables)</span
+          >
+        </div>
+        <p
+          style="
+            font-size: 0.85rem;
+            color: rgba(255, 255, 255, 0.82);
+            margin: 0.75rem 0 1.25rem;
+            max-width: 720px;
+          "
+        >
+          <em>
+            Published independently in a personal capacity; all views, code, and
+            analyses are the author&rsquo;s own.
+          </em>
+        </p>
+        <div class="hero-actions">
+          <a
+            class="btn btn-primary"
+            href="downloads/Executive_Briefing_Lough_Neagh.pdf"
+            >Read 4-Page Executive Briefing (PDF)</a
+          >
+          <a
+            class="btn btn-secondary"
+            href="downloads/Lough_Neagh_Technical_Report_v1.0.pdf"
+            >Full Technical Report (48 Pages)</a
+          >
+          <a
+            class="btn btn-secondary"
+            href="downloads/Lough_Neagh_Research_Preprint_v1.0.pdf"
+            >Research Preprint (40 Pages)</a
+          >
+          <a class="btn btn-secondary" href="#reports"
+            >Reports, Preprint &amp; Code</a
+          >
+        </div>
+      </div>
+    </header>
+
+    <!-- KEY METRICS AT A GLANCE -->
+    <section class="kpi-band" aria-label="Key metrics">
+      <div class="kpi-grid">
+        <div class="kpi-card alert">
+          <div class="kpi-value">48.9%</div>
+          <div class="kpi-label">
+            Share of monitored dissolved phosphorus delivered by the River
+            Blackwater (94.8 t/yr FWMC SRP; 226.8 t/yr storm TP).
+          </div>
+        </div>
+        <div class="kpi-card alert">
+          <div class="kpi-value">2013</div>
+          <div class="kpi-label">
+            Structural break year shifting weather-adjusted river SRP from
+            &minus;3.78%/yr to +3.04%/yr (&delta;<sub>2</sub> = +0.0682/yr,
+            <em>p</em> = 0.0012).
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value">94.8%</div>
+          <div class="kpi-label">
+            Approval rate among decided farm planning applications (164
+            approved, 9 refused); 93.49% sit within 250 m of top-decile runoff
+            paths.
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value">11.51 : 1</div>
+          <div class="kpi-label">
+            Pillar 1 direct farm payments (£137.65M / £34.41M yr&minus;1) vs.
+            Pillar 2 agri-environment grants (£11.96M / £2.99M yr&minus;1)
+            across 7 riparian postcodes.
+          </div>
+        </div>
+        <div class="kpi-card alert">
+          <div class="kpi-value">£490.20</div>
+          <div class="kpi-label">
+            Mean court fine across 51 farm pollution prosecutions
+            (2017&ndash;2021 NIAO audit); 76.8% of 1,480 confirmed cases drew no
+            formal action.
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-value">2066</div>
+          <div class="kpi-label">
+            Earliest modelled year reaching &le; 35 &mu;g/L TP (41 yrs), under
+            &minus;65% external cuts paired with 80% sediment suppression.
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MAIN ARTICLE -->
+    <main>
+      <div class="callout note" id="collaboration">
+        <div class="callout-title">
+          Author Note, Reproducibility &amp; Collaboration
+        </div>
+        <p>
+          This release is an open-source, reproducible working preprint
+          published independently in a personal capacity by Dr Dermot Kerr; all
+          views, code, and analyses are the author&rsquo;s own.
+        </p>
+        <p>
+          Drawing on a background in computer science, data science, and
+          artificial intelligence, this work focuses on multi-source data
+          integration, reproducible pipelines, statistical diagnostics, and
+          numerical modelling. Ecological and policy context is drawn from
+          peer-reviewed limnological literature and official statutory audits.
+          All underlying datasets are publicly sourced, outputs are
+          deterministically reproduced via <code>make all</code>, and core
+          numerical invariants are validated via an automated
+          <code>pytest</code> suite.
+        </p>
+        <p>
+          To strengthen a future peer-reviewed edition, interdisciplinary
+          critique and collaboration are welcomed, particularly in:
+        </p>
+        <ul>
+          <li>
+            <strong>Freshwater ecology &amp; limnology:</strong> sediment
+            phosphorus dynamics, internal loading, and coupled 3D
+            hydrodynamic&ndash;biogeochemical modelling;
+          </li>
+          <li>
+            <strong
+              >Cross-border hydrology &amp; agricultural economics:</strong
+            >
+            Republic of Ireland (EPA/OPW) data harmonisation for
+            Difference-in-Differences (DiD) controls and slurry N:P landbank
+            modelling;
+          </li>
+          <li>
+            <strong>Environmental law &amp; water engineering:</strong>
+            statutory enforcement benchmarks and wastewater/CSO abatement
+            costing.
+          </li>
+        </ul>
+        <p>
+          To flag a bug, suggest a methodological improvement, or discuss
+          collaboration, please open an issue or discussion on the accompanying
+          GitHub repository.
+        </p>
+      </div>
+
+      <p>
+        Between 2023 and 2026, Lough Neagh experienced recurring, basin-wide
+        summer cyanobacterial blooms. Covering 383 km&sup2;, Lough Neagh is the
+        largest freshwater lake in the UK and Ireland and supplies approximately
+        40% of Northern Ireland&rsquo;s public drinking water
+        (~770,000&ndash;785,000 resident-equivalents; ~407 MLD total abstraction
+        across four primary works totalling 377 MLD nominal capacity).
+        Persistent algal blooms disrupted commercial fishing, placed additional
+        strain on public drinking water treatment, and compounded long-term
+        pressures on wild bird populations.
+      </p>
+      <p>
+        Public discussion has often examined individual factors in isolation,
+        agricultural runoff, wastewater overflows, invasive zebra mussels,
+        warmer weather, or commercial sand dredging. To evaluate these drivers
+        together on a consistent empirical basis, this study integrates 16
+        official public data domains (207 source files, 4.13 GB, including 75
+        data tables, 18 government spreadsheets, 16 spatial map layers, and 40
+        statutory reports) covering 1970 to September 2026. These records span
+        river water chemistry, daily river flow gauges, agricultural censuses,
+        anonymised subsidy disclosures, statutory planning logs, confirmed
+        pollution registers, automated lake buoy telemetry, Copernicus
+        Sentinel-2 satellite imagery, and peer-reviewed studies published
+        through late 2026.
+      </p>
+
+      <div class="callout" id="summary">
+        <div class="callout-title">
+          Summary Mechanism: Nutrient Accumulation, Physical Modifiers, and
+          Sediment Lag
+        </div>
+        <p>
+          The multi-dataset synthesis indicates that no single factor explains
+          the 2023&ndash;2026 blooms in isolation. Rather, three interacting
+          mechanisms govern the lake&rsquo;s response:
+        </p>
+        <ul>
+          <li>
+            <strong
+              >Nutrient Accumulation (External Inputs and Legacy
+              Sediment):</strong
+            >
+            Phosphorus from livestock manure, fertiliser, and wastewater has
+            accumulated over decades, leaving an estimated 20,000-tonne mobile
+            phosphorus pool in Lough Neagh&rsquo;s bottom sediments alongside
+            hundreds of tonnes of annual fluvial inputs.
+          </li>
+          <li>
+            <strong>Optical and Thermal Modifiers:</strong> Invasive zebra
+            mussels (<em>Dreissena polymorpha</em>) reduced suspended
+            particulate matter (empirical NIEA in-lough median suspended solids
+            dropped to 4.5&ndash;6.0 mg/L in 2020&ndash;2022), extending
+            underwater light penetration past 5.5 metres. Automated lake buoy
+            telemetry (Late 2024&ndash;2026, applied diagnostically to interpret
+            2023 thermal forcing) indicates that open-water cyanobacterial
+            fluorescence increases sharply once water temperature crosses
+            roughly 14.2&deg;C&ndash;14.5&deg;C (master inflection 14.45&deg;C;
+            90th-percentile upper envelope <em>R</em>&sup2; = 0.835).
+          </li>
+          <li>
+            <strong>Internal Sediment Hysteresis:</strong> Lough Neagh is wide
+            (~30 km across) and shallow (8.9 metres mean depth). Routine wind
+            mixing resuspends bottom sediments and recycles legacy phosphorus
+            into the water column, creating multi-decadal lag times even after
+            external river loads are reduced.
+          </li>
+        </ul>
+      </div>
+
+      <figure>
+        <img
+          src="assets/figures/figure_03_crisis_catalyst_timeline.png"
+          alt="Chart of rainfall, water temperature crossing 14.45 degrees C, dissolved oxygen variation, and satellite algae extent from 2021 to 2026."
+          loading="lazy"
+        />
+        <figcaption>
+          <strong
+            >Figure 1. Hydro-meteorological forcing, thermal activation
+            threshold, and satellite canopy index (2021&ndash;2026):</strong
+          >
+          Automated lake buoy telemetry (Late 2024&ndash;2026, applied
+          diagnostically to 2023 thermal and rainfall forcing) indicates
+          cyanobacterial fluorescence increases sharply above approximately
+          14.45&deg;C (daily-mean DO smooths nocturnal troughs; Sentinel-2
+          tracks dense canopy exceedance at NDVI &gt; 0.40 alongside lake-wide
+          mean NDVI).
+          <span class="zoom-hint">(Click to enlarge)</span>
+        </figcaption>
+      </figure>
+
+      <!-- SECTION 1: TRIBUTARY PHOSPHORUS LOADING -->
+      <h2 id="rivers">1. Tributary Phosphorus Loading (1990&ndash;2024)</h2>
+      <p>
+        Six primary tributaries account for the monitored river inflows to Lough
+        Neagh. Pairing 35 years of discrete NIEA river chemistry
+        (1990&ndash;2024; 4,330 paired samples) with daily NRFA hydrometric
+        discharge records enables estimation of both Flow-Weighted Mean
+        Concentration (FWMC) Soluble Reactive Phosphorus (SRP, the bioavailable
+        dissolved fraction) and piecewise storm-integrated Total Phosphorus (TP,
+        incorporating particulate transport during high flows).
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Main River</th>
+              <th class="num">Dissolved Phosphorus (SRP)</th>
+              <th class="num">Share of Monitored SRP</th>
+              <th class="num">Total Phosphorus (With Storms)</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr class="highlight-row">
+              <td>River Blackwater</td>
+              <td class="num">94.8 tonnes/yr</td>
+              <td class="num">48.9%</td>
+              <td class="num">226.8 tonnes/yr</td>
+            </tr>
+            <tr>
+              <td>Ballinderry River</td>
+              <td class="num">27.7 tonnes/yr</td>
+              <td class="num">14.3%</td>
+              <td class="num">75.2 tonnes/yr</td>
+            </tr>
+            <tr>
+              <td>Upper Bann</td>
+              <td class="num">22.0 tonnes/yr</td>
+              <td class="num">11.4%</td>
+              <td class="num">54.6 tonnes/yr</td>
+            </tr>
+            <tr>
+              <td>Six Mile Water</td>
+              <td class="num">20.3 tonnes/yr</td>
+              <td class="num">10.4%</td>
+              <td class="num">47.0 tonnes/yr</td>
+            </tr>
+            <tr>
+              <td>Moyola River</td>
+              <td class="num">15.1 tonnes/yr</td>
+              <td class="num">7.8%</td>
+              <td class="num">38.2 tonnes/yr</td>
+            </tr>
+            <tr>
+              <td>River Main</td>
+              <td class="num">14.1 tonnes/yr</td>
+              <td class="num">7.3%</td>
+              <td class="num">39.0 tonnes/yr</td>
+            </tr>
+            <tr class="total-row">
+              <td>Total (6 Main Rivers)</td>
+              <td class="num">193.9 tonnes/yr</td>
+              <td class="num">100.0%</td>
+              <td class="num">480.7 tonnes/yr</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <p>
+        The River Blackwater contributes nearly half (48.9%) of monitored
+        dissolved phosphorus (94.8 tonnes/yr FWMC SRP) and 226.8 tonnes/yr of
+        storm-integrated TP out of the 480.7 tonnes/yr monitored six-river storm
+        TP baseline. Across all six rivers, a parallel stratified Beale ratio
+        check yields 192.9 tonnes/yr SRP versus 193.9 tonnes/yr FWMC (agreeing
+        within 0.56%). Three catchments, the Blackwater, Ballinderry, and Upper
+        Bann, together deliver 74.6% of monitored SRP. Spatially, 74.6% of the
+        Blackwater basin lies in Northern Ireland and 25.4% in County Monaghan
+        (Republic of Ireland); EPA Ireland and Monaghan County Council registers
+        were not ingested in this Northern Ireland-only archive.
+      </p>
+      <p>
+        Concentration&ndash;discharge (<em>C&ndash;Q</em>) scaling indicates how
+        phosphorus enters the tributaries. Whereas point-source discharges are
+        diluted during heavy rainfall, phosphorus concentrations across the
+        monitored rivers increase markedly during high-flow storm events,
+        consistent with diffuse mobilisation from saturated agricultural soils
+        and surface-applied slurry.
+      </p>
+      <p>
+        Public wastewater infrastructure constitutes a distinct secondary
+        source. Northern Ireland Water&rsquo;s register lists 853 combined storm
+        overflows (CSOs) across the basin: 325 modelled assets spill an
+        estimated 3.76 million m&sup3;/yr (mean 11,574 m&sup3;/yr per modelled
+        overflow), while 528 assets (61.9%) lack published modelled spill
+        volumes, making 3.76 million m&sup3;/yr a lower bound. Public wastewater
+        treatment works also sustain bioavailable orthophosphate concentrations
+        during dry summer baseflows when diffuse runoff subsides.
+      </p>
+
+      <figure>
+        <img
+          src="assets/figures/figure_01_tributary_loads.png"
+          alt="Chart comparing phosphorus loads across the six main rivers flowing into Lough Neagh."
+          loading="lazy"
+        />
+        <figcaption>
+          <strong
+            >Figure 2. Tributary phosphorus loading and storm mobilisation
+            (1990&ndash;2024):</strong
+          >
+          The River Blackwater accounts for 48.9% of monitored dissolved
+          phosphorus entering Lough Neagh, with positive
+          concentration&ndash;discharge scaling across high-flow storm events.
+          <span class="zoom-hint">(Click to enlarge)</span>
+        </figcaption>
+      </figure>
+
+      <!-- SECTION 2: POST-2013 STRUCTURAL BREAK ANALYSIS -->
+      <h2 id="shift-2013">2. Post-2013 Structural Break Analysis</h2>
+      <p>
+        Between 1990 and 2012, monitored tributary phosphorus loads followed a
+        steady downward trajectory, consistent with Urban Waste Water Treatment
+        Directive phosphorus-stripping upgrades at public wastewater treatment
+        works during the 1990s&ndash;2000s alongside earlier agricultural
+        nutrient controls.
+      </p>
+      <p>
+        Around 2013, that trajectory reversed. In 2013, the Northern Ireland
+        Executive launched <em>Going for Growth</em>, targeting major output
+        expansion across the dairy, pig, and poultry sectors ahead of the 2015
+        abolition of EU milk quotas. From 2013 onward, the Northern Ireland
+        dairy herd expanded roughly four times faster annually (+2,689 cows/yr
+        compared with +655 cows/yr before 2013), accompanied by marked increases
+        in pig and poultry inventories.
+      </p>
+      <p>
+        To test whether wetter weather alone accounts for post-2013 load
+        increases, an interrupted time-series regression model with
+        Newey&ndash;West HAC standard errors was fitted over 1990&ndash;2024
+        while controlling for annual river discharge (ln <em>Q</em><sub>t</sub>)
+        and an antecedent precipitation index derived from daily Aldergrove
+        rainfall:
+      </p>
+      <ul>
+        <li>
+          <strong>Pre-2013 trajectory:</strong> Weather-adjusted basin SRP
+          declined at &minus;3.78%/yr, partly reflecting 1990s&ndash;2000s
+          public wastewater treatment phosphorus-stripping upgrades alongside
+          early agricultural controls.
+        </li>
+        <li>
+          <strong>Post-2013 structural shift:</strong> The flow-adjusted slope
+          shifted upward by &delta;<sub>2</sub> = +0.0682/yr (<em>p</em> =
+          0.0012; multivariate Chow <em>F</em>(4,27) = 5.88, <em>p</em> =
+          0.0016), reversing the prior decline into a net upward trend of
+          +3.04%/yr.
+        </li>
+        <li>
+          <strong>Consistent reversal across tributaries:</strong> Applying the
+          same flow- and moisture-adjusted specification to each tributary
+          individually shows that all six rivers reversed sign from negative to
+          positive after 2013 (four reaching <em>p</em> &lt; 0.01, while the
+          River Blackwater and Upper Bann exhibit the same upward shift amid
+          higher inter-annual storm-hydrograph variance).
+        </li>
+      </ul>
+
+      <div class="callout note">
+        <div class="callout-title">Methodological Scope Note</div>
+        <p>
+          <em>Going for Growth</em> (2013) was explicitly designed to expand
+          output in anticipation of the 2015 end of EU milk quotas, so domestic
+          policy targets and European market liberalisation operated together as
+          a combined 2013&ndash;2015 intensification regime. As harmonised
+          Republic of Ireland control basins (EPA/OPW) were not ingested in this
+          dataset, statistical tests cannot separate Northern Ireland-specific
+          policy effects from wider island-wide dairy expansion. Controlling for
+          meteorology, however, the post-2013 reversal is observed across all
+          six monitored catchments and coincides with rapid livestock expansion
+          and rising soil phosphorus saturation.
+        </p>
+      </div>
+
+      <!-- SECTION 3: PLANNING APPROVALS AND HYDROLOGICAL CONNECTIVITY -->
+      <h2 id="planning">3. Planning Approvals and Hydrological Connectivity</h2>
+      <p>
+        Between 2016 and 2024, 442 planning applications for intensive livestock
+        housing, slurry storage, and anaerobic digesters were logged within the
+        Lough Neagh basin. Among the 173 applications with recorded final
+        decisions (259 remained pending or unrecorded; 10 were withdrawn), 164
+        were approved and 9 refused, representing a 94.8% approval rate.
+      </p>
+      <p>
+        To evaluate whether approved sites sit preferentially closer to drainage
+        pathways than rural land in general, spatial point-process testing was
+        conducted against official SciMAP surface-runoff layers (more than 2.19
+        million mapped 5 &times; 5 m cells across the Lough Neagh, Blackwater,
+        and Upper Bann basins) using a 10,000-iteration terrestrial land-masked
+        Monte Carlo null model (excluding open lake water):
+      </p>
+      <ul>
+        <li>
+          Across the three SciMAP-mapped basins (<em>N</em> = 215), 47.44% of
+          intensive agricultural sites lie within 100 metres, 93.49% within 250
+          metres, and 100% within 500 metres of top-decile diffuse runoff
+          pathways.
+        </li>
+        <li>
+          Restricting strictly to approved, non-biogas livestock and slurry
+          applications yields a nearly identical distribution:
+          91.67%&ndash;92.45% lie within 250 metres (44/48 excluding all
+          biogas-tagged applications; 49/53 excluding standalone biogas units)
+          and 100% within 500 metres.
+        </li>
+        <li>
+          Random terrestrial points generated across the same basins fall within
+          250 metres of top-decile runoff pathways 94.22% of the time (<em
+            >p</em
+          >
+          = 0.74).
+        </li>
+      </ul>
+      <p>
+        These results indicate that intensive agricultural siting does not
+        systematically target riparian strips relative to the regional baseline;
+        instead, hydrological connectivity across the clay-rich, heavily drained
+        basin is landscape-ubiquitous. Evaluating individual planning
+        applications in isolation without a cumulative catchment nutrient
+        ceiling therefore leaves aggregate watershed loading unconstrained.
+      </p>
+      <p>
+        Concurrently, under Nitrates Action Programme (NAP) derogations, an
+        annual average of 451 farms (462 farms covering 41,580 hectares in 2024)
+        held exemptions to apply up to 250 kg N/ha of livestock manure rather
+        than the standard 170 kg N/ha limit. Applying reported spreading rates
+        and standard UK/NI dairy slurry N:P bounds (4.5:1 to 6.5:1) indicates
+        roughly 1,547 tonnes/yr of surplus manure nitrogen (2,079 tonnes in
+        2024, with a single-year dip in 2018 corresponding to the summer
+        drought/fodder crisis) and 238&ndash;344 tonnes/yr of surplus manure
+        phosphorus applied to land (central estimate 281 tonnes/yr;
+        320&ndash;462 tonnes in 2024), representing land-applied manure
+        surpluses rather than direct river export, across catchments where
+        44%&ndash;54% of tested fields already register at Olsen P Index 3 or
+        above.
+      </p>
+
+      <figure>
+        <img
+          src="assets/figures/figure_02_spatial_risk_overlay.png"
+          alt="Map showing intensive farm planning sites across the Lough Neagh basin and proximity to top-decile SciMAP runoff pathways."
+          loading="lazy"
+        />
+        <figcaption>
+          <strong
+            >Figure 3. Spatial distribution of intensive agricultural planning
+            sites and SciMAP hydrological connectivity:</strong
+          >
+          Comparison of mapped planning applications against a 10,000-iteration
+          terrestrial land-masked Monte Carlo null model (93.49% vs. 94.22%
+          within 250 m; <em>p</em> = 0.74).
+          <span class="zoom-hint">(Click to enlarge)</span>
+        </figcaption>
+      </figure>
+
+      <!-- SECTION 4: AGRICULTURAL SUBSIDIES AND STATUTORY ENFORCEMENT -->
+      <h2 id="money">4. Agricultural Subsidies and Statutory Enforcement</h2>
+      <p>
+        Public agricultural expenditure and statutory pollution enforcement
+        around Lough Neagh were audited using official 2022&ndash;2025 CAP
+        payment disclosures across the seven primary riparian postcode sectors
+        (<code>BT45</code>, <code>BT71</code>, <code>BT41</code>,
+        <code>BT29</code>, <code>BT67</code>, <code>BT28</code>,
+        <code>BT26</code>). All individual beneficiary names and identifiers
+        were stripped prior to analysis in accordance with UK GDPR principles.
+      </p>
+      <ul>
+        <li>
+          <strong>Pillar 1 area-based direct payments:</strong>
+          £137.65 million over four years (£34.41 million/yr), averaging £12,283
+          per recipient per year across approximately 2,801 beneficiaries.
+        </li>
+        <li>
+          <strong>Pillar 2 agri-environment grants:</strong>
+          £11.96 million over four years (£2.99 million/yr).
+        </li>
+        <li>
+          <strong>Public-funding alignment gap (11.51 : 1):</strong> While
+          Pillar 1 payments are designed for farm income support and food
+          security rather than environmental subsidies, the 11.51 : 1 ratio
+          (£137.65M vs. £11.96M; excluding £754,686.41 in other CAP schemes in
+          <code>BT71</code>) indicates that approximately 92% of combined Pillar
+          1 and Pillar 2 funding in riparian postcodes carries no binding
+          phosphorus-reduction conditionality.
+        </li>
+      </ul>
+
+      <figure>
+        <img
+          src="assets/figures/figure_04_policy_and_subsidies.png"
+          alt="Agricultural Policy Drivers, Subsidy Allocation and Soil Saturation across Northern Ireland and the Lough Neagh basin."
+          loading="lazy"
+        />
+        <figcaption>
+          <strong
+            >Figure 4. Agricultural Policy Drivers, Subsidy Allocation &amp;
+            Soil Saturation:</strong
+          >
+          (A) DAERA Agricultural Census livestock trajectories
+          (1990&ndash;2024); (B) Pillar 1 direct aid vs. Pillar 2
+          agri-environment grants over four years (11.51 : 1); (C) Nitrates
+          Action Programme derogated grassland area and surplus manure N
+          (2011&ndash;2024; 2018 dip aligns with the summer drought/fodder
+          crisis); (D) Sub-basin Olsen P soil saturation profiles (AFBI SNHS).
+          <span class="zoom-hint">(Click to enlarge)</span>
+        </figcaption>
+      </figure>
+
+      <p>
+        Enforcement statistics from NIEA and the Northern Ireland Audit Office
+        (NIAO) show limited financial deterrence alongside this funding
+        distribution:
+      </p>
+      <ul>
+        <li>
+          Between 2011 and 2024, NIEA confirmed 16,098 water pollution incidents
+          across Northern Ireland, including 4,195 (26.1%) attributed to
+          agriculture, 2,230 to industry, and 1,724 to Northern Ireland Water.
+        </li>
+        <li>
+          In its 2024 audit of 1,480 confirmed agricultural pollution incidents
+          (2017&ndash;2021), the NIAO reported that 76.8% resulted in no formal
+          enforcement action.
+        </li>
+        <li>
+          273 cases (18.4%) resulted in cross-compliance subsidy deductions
+          averaging £1,634 (roughly 13% of mean annual riparian Pillar 1
+          payments).
+        </li>
+        <li>
+          51 cases (3.4%) proceeded to court prosecution, with fines averaging
+          £490.20, an indicative order-of-magnitude benchmark equivalent to
+          roughly 4% of mean annual riparian direct aid (comparing
+          2017&ndash;2021 NIAO fines against 2022&ndash;2025 CAP payments rather
+          than a matched cohort). While NIEA operates an advice-and-guidance
+          framework and faces criminal evidentiary standards in court, these
+          figures are consistent with NIAO (2024) and OEP (2026) conclusions
+          regarding weak deterrence.
+        </li>
+      </ul>
+
+      <!-- SECTION 5: ECOLOGICAL MODIFIERS, DRINKING WATER, AND WATERFOWL TRENDS -->
+      <h2 id="other-factors">
+        5. Ecological Modifiers, Drinking Water, and Waterfowl Trends
+      </h2>
+      <p>
+        Peer-reviewed studies and statutory audits published between 2024 and
+        late 2026 provide additional context on ecological modifiers and
+        downstream impacts:
+      </p>
+      <ul>
+        <li>
+          <strong
+            >Invasive Zebra Mussels and Underwater Light Penetration:</strong
+          >
+          Filter feeding by <em>Dreissena polymorpha</em> reduced suspended
+          solids (empirical NIEA median falling to 4.5&ndash;6.0 mg/L in
+          2020&ndash;2022 before rising to 19.0&ndash;25.5 mg/L during the
+          2023&ndash;2024 blooms), expanding euphotic light penetration from
+          approximately 2.5 metres to 5.5&ndash;8.0 metres. In a
+          nutrient-enriched, shallow lake, deeper light penetration illuminates
+          benthic sediments containing resting cyanobacterial cells and
+          accelerates bloom onset when summer temperatures cross the thermal
+          threshold.
+        </li>
+        <li>
+          <strong>Commercial Sand Dredging (April 2026 Sonar Survey):</strong>
+          Dredging extracts approximately 1.45 million tonnes/yr of sand from
+          Lough Neagh (~58&times; estimated fluvial sediment inflow of ~25,000
+          tonnes/yr). A multi-beam sonar study published in April 2026 (<em
+            >Reid et al.</em
+          >) documented lakebed lowering of approximately 12 metres in parts of
+          the northwest basin, removing submerged macrophyte habitat and
+          increasing physical substrate disturbance. Dredging does not introduce
+          external phosphorus, but it acts as a physical modifier of lakebed
+          stability.
+        </li>
+        <li>
+          <strong
+            >Public Drinking Water Supply (2024&ndash;2025 DWI Audits, Published
+            2026):</strong
+          >
+          Four primary water treatment works abstract roughly 407 MLD in total
+          (377 MLD combined listed nominal capacity), supplying approximately
+          40% of Northern Ireland&rsquo;s public drinking water
+          (~770,000&ndash;785,000 resident-equivalents; nominal
+          distribution-zone sums overlap across blended networks). Following a
+          97.84% trihalomethane (THM) compliance dip in 2023 and two September
+          2024 taste-and-odour events at Castor Bay and Moyola (overall 2024
+          compliance 99.88%), granular activated carbon treatment upgrades
+          supported 99.91% compliance across more than 102,000 tests in the
+          Drinking Water Inspectorate&rsquo;s 2025 annual report (published
+          2026), with no major algae-related tap-water failures despite
+          recurring raw-water blooms.
+        </li>
+        <li>
+          <strong>Waterfowl Declines, Toxins, and Fish Kills:</strong> A 2024
+          peer-reviewed study confirmed microcystins and enteric bacteria in
+          summer bloom waters. Over 35 years (1990&ndash;2024), British Trust
+          for Ornithology (BTO) WeBS counts show wintering diving ducks declined
+          sharply (&minus;87.3% overall: Pochard &minus;95.0%, Goldeneye
+          &minus;87.4%, Tufted Duck &minus;76.4%), consistent with benthic
+          food-web degradation alongside milder European winters. DAERA&rsquo;s
+          fish-kill register (2018&ndash;2025) additionally records 9,109
+          casualties across 11 major documented basin events.
+        </li>
+      </ul>
+
+      <figure>
+        <img
+          src="assets/figures/figure_08_counter_argument_diagnostics.png"
+          alt="Chart showing the Blackwater transboundary split, in-lough suspended solids and photic depth, sand dredging volume, and NIAO enforcement funnel."
+          loading="lazy"
+        />
+        <figcaption>
+          <strong
+            >Figure 5. Transboundary, optical, dredging &amp; enforcement
+            diagnostics:</strong
+          >
+          (A) 74.6% of the Blackwater basin lies in NI (ROI EPA / Monaghan
+          County Council records not ingested in this NI-only archive); (B)
+          Empirical NIEA in-lough suspended solids (1993&ndash;2024) and
+          published euphotic depth regimes; (C) Sand dredging (1.45 Mt/yr) vs.
+          river sediment (~25,000 t/yr) and monitored 6-river storm TP (480.7
+          t/yr); (D) NIAO 2017&ndash;2021 enforcement funnel.
+          <span class="zoom-hint">(Click to enlarge)</span>
+        </figcaption>
+      </figure>
+
+      <figure>
+        <img
+          src="assets/figures/figure_05_drinking_water_and_biodiversity.png"
+          alt="Water treatment works capacities, Long-Term Decline in Wintering Diving Waterfowl (1990-2024), fish kill casualties, and DWI compliance."
+          loading="lazy"
+        />
+        <figcaption>
+          <strong
+            >Figure 6. Drinking water infrastructure, Long-Term Decline in
+            Wintering Diving Waterfowl, and fish-kill records:</strong
+          >
+          (A) Four primary WTWs (377 MLD nominal capacity out of ~407 MLD total
+          abstraction); (B) Long-Term Decline in Wintering Diving Waterfowl
+          (1990&ndash;2024; Pochard &minus;95.0%, Goldeneye &minus;87.4%, Tufted
+          Duck &minus;76.4%); (C) Confirmed basin fish kills (2018&ndash;2025;
+          9,109 casualties across 11 major DAERA-documented events); (D) NI DWI
+          compliance (2018&ndash;2025), showing the 2023 THM dip (97.84%) and
+          2024&ndash;2025 recovery (99.88%&ndash;99.91%).
+          <span class="zoom-hint">(Click to enlarge)</span>
+        </figcaption>
+      </figure>
+
+      <!-- SECTION 6: MODELLED 50-YEAR RECOVERY TRAJECTORIES -->
+      <h2 id="recovery">
+        6. Modelled 50-Year Recovery Trajectories (2025&ndash;2075)
+      </h2>
+      <p>
+        A coupled two-compartment ordinary differential equation (ODE) model
+        integrated via adaptive Runge&ndash;Kutta
+        (<code>scipy.integrate.solve_ivp</code>, RK45) was used to simulate
+        Total Phosphorus exchange between the well-mixed water column
+        (initialised at 140 &mu;g/L) and a 20,000-tonne active mobile sediment
+        pool over 2025&ndash;2075 against the statutory Water Framework
+        Directive Good Ecological Status threshold (<&le; 35 &mu;g/L).
+      </p>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Modelled Scenario (2025&ndash;2075)</th>
+              <th class="num">Projected 2035</th>
+              <th class="num">Projected 2050</th>
+              <th class="num">Projected 2075</th>
+              <th>Reaches &le; 35 &mu;g/L Target?</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <strong>A. Business as Usual</strong> (0% external load cut)
+              </td>
+              <td class="num">133.4 &mu;g/L</td>
+              <td class="num">125.8 &mu;g/L</td>
+              <td class="num">118.1 &mu;g/L</td>
+              <td>No &mdash; remains well above target</td>
+            </tr>
+            <tr>
+              <td>
+                <strong>B. Modest External Cuts</strong> (&minus;15% external
+                load)
+              </td>
+              <td class="num">120.5 &mu;g/L</td>
+              <td class="num">111.7 &mu;g/L</td>
+              <td class="num">102.9 &mu;g/L</td>
+              <td>No &mdash; remains well above target</td>
+            </tr>
+            <tr>
+              <td>
+                <strong>C. Major External Cuts Only</strong> (&minus;40%
+                external load)
+              </td>
+              <td class="num">99.0 &mu;g/L</td>
+              <td class="num">88.2 &mu;g/L</td>
+              <td class="num">77.5 &mu;g/L</td>
+              <td>No &mdash; internal sediment release persists</td>
+            </tr>
+            <tr class="highlight-row">
+              <td>
+                <strong
+                  >D. Deep External Cuts (&minus;65%) + 80% Sediment
+                  Suppression</strong
+                >
+              </td>
+              <td class="num">38.6 &mu;g/L</td>
+              <td class="num">36.6 &mu;g/L</td>
+              <td class="num">34.3 &mu;g/L</td>
+              <td><strong>Yes &mdash; by 2066 (41 years)</strong></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <figure>
+        <img
+          src="assets/figures/figure_06_lake_recovery_scenarios.png"
+          alt="Graph showing four 50-year recovery trajectories for Lough Neagh phosphorus levels from 2025 to 2075."
+          loading="lazy"
+        />
+        <figcaption>
+          <strong
+            >Figure 7. Coupled two-compartment RK45 lake recovery simulation
+            (2025&ndash;2075) &amp; Action Plan audit:</strong
+          >
+          (A) 50-year Lake TP trajectories; (B) 50-year estimated Lake SRP
+          (scaled at 0.65 &times; TP); (C) External vs. internal sediment flux
+          hysteresis (Scenario C); (D) DAERA 37-Point Action Plan baseline
+          structure (5/37 both funded and statutory in July 2024). Across a
+          27-point physical sensitivity grid ({15k, 20k, 25k} t sediment mass,
+          settling velocity, and burial rate), external cuts alone (&minus;15%,
+          &minus;40%, or &minus;65%) fail to reach 35 &mu;g/L by 2075 (0/27),
+          while Scenario D (&minus;65% external + 80% sediment suppression)
+          reaches &le; 35 &mu;g/L by 2066 (41 yrs; 15/27 sets; 3/27 at 60%
+          partial capping). As external cuts are applied instantaneously
+          (omitting soil-P drawdown lag), simulated timelines represent
+          optimistic lower bounds.
+          <span class="zoom-hint">(Click to enlarge)</span>
+        </figcaption>
+      </figure>
+
+      <div class="callout warning">
+        <div class="callout-title">
+          Policy Implementation Status (Late 2026)
+        </div>
+        <p>
+          In-lake chemical sediment capping remains logistically challenging and
+          unproven at the scale of a 383 km&sup2; wind-mixed lake where routine
+          wind speeds (&gt; 5 m/s) resuspend bottom sediments. Sustained
+          reductions in external catchment inputs, prioritising the River
+          Blackwater, Ballinderry, and Upper Bann, therefore remain the primary
+          operational lever.
+        </p>
+        <p>
+          By late 2026, DAERA reported roughly 23 of 37 Action Plan actions
+          delivered (compared with 5 of 37 categorised as both funded and
+          statutory in the July 2024 baseline), including soil-testing support,
+          slurry-processing initiatives, and expanded buoy monitoring. Following
+          the stalled 2026&ndash;2029 review, DAERA closed its revised Nutrients
+          Action Programme (NAP) 2027&ndash;2030 consultation in September 2026,
+          accompanied by September 2026 Office for Environmental Protection
+          (OEP) statutory advice recommending enforceable nutrient limits and
+          expanded compliance resourcing; binding new regulations and
+          legislation for an independent Environmental Protection Agency
+          remained pending enactment.
+        </p>
+      </div>
+
+      <!-- SECTION 7: REPORTS, PREPRINT, AND REPRODUCIBLE CODE -->
+      <h2 id="reports">7. Reports, Preprint, and Reproducible Code</h2>
+      <p>
+        This web summary accompanies three downloadable PDF documents, a
+        plain-text Markdown mirror, and the complete reproducible code and data
+        repository.
+      </p>
+
+      <div class="downloads-grid">
+        <div class="dl-card">
+          <div>
+            <span class="dl-tag">Executive Summary &middot; 4 Pages</span>
+            <h3>Executive Briefing (PDF)</h3>
+            <p>
+              Concise 4-page summary with four core figures and
+              scenario-consistent management options.
+            </p>
+          </div>
+          <a class="dl-btn" href="downloads/Executive_Briefing_Lough_Neagh.pdf"
+            >Download 4-Page Briefing</a
+          >
+        </div>
+
+        <div class="dl-card">
+          <div>
+            <span class="dl-tag">Technical &middot; 48 Pages</span>
+            <h3>Full Technical Report (PDF)</h3>
+            <p>
+              Complete equations, 35 verified output tables, econometric
+              diagnostics, 27-point ODE sensitivity grid, and references.
+            </p>
+          </div>
+          <a
+            class="dl-btn"
+            href="downloads/Lough_Neagh_Technical_Report_v1.0.pdf"
+            >Download Technical Report</a
+          >
+        </div>
+
+        <div class="dl-card">
+          <div>
+            <span class="dl-tag">Academic &middot; 40 Pages</span>
+            <h3>Research Preprint (PDF)</h3>
+            <p>
+              Working preprint detailing the multi-source data architecture,
+              statistical methods, and coupled dynamic modelling.
+            </p>
+          </div>
+          <a
+            class="dl-btn"
+            href="downloads/Lough_Neagh_Research_Preprint_v1.0.pdf"
+            >Download Research Preprint</a
+          >
+        </div>
+
+        <div class="dl-card">
+          <div>
+            <span class="dl-tag">Plain Text &middot; Markdown</span>
+            <h3>Portable Plain-Text Summary</h3>
+            <p>
+              Plain-text Markdown mirror of this synthesis for offline reading,
+              archiving, or external sharing.
+            </p>
+          </div>
+          <a
+            class="dl-btn"
+            href="downloads/Lough_Neagh_OSINT_Article_writeas.md"
+            >Open Plain-Text Version</a
+          >
+        </div>
+
+        <div class="dl-card" style="grid-column: 1 / -1">
+          <div>
+            <span class="dl-tag">Open Source &middot; MIT / OGL v3.0</span>
+            <h3>Source Code, Data &amp; Reproducibility (GitHub)</h3>
+            <p>
+              All analytical Python scripts
+              (<code>scripts/01</code>&ndash;<code>08</code>), 35 derived output
+              tables, dataset licences (<code>DATA_LICENCES.md</code>), and the
+              <code>pytest</code> verification suite.
+            </p>
+          </div>
+          <a
+            class="dl-btn"
+            href="https://github.com/k-der/lough-neagh-water-quality"
+            target="_blank"
+            rel="noopener"
+            >View Repository on GitHub &rarr;</a
+          >
+        </div>
+      </div>
+    </main>
+
+    <footer>
+      <div class="footer-inner">
+        <p>
+          <strong
+            >Lough Neagh Water Quality Synthesis (Working Preprint v1.0, January
+            2027)</strong
+          >
+        </p>
+        <p>
+          <strong>Author:</strong> Dr Dermot Kerr &middot; Full code, data
+          licences (<code>DATA_LICENCES.md</code>), and reproduction guide
+          (<code>README.md</code>) are available in the accompanying GitHub
+          repository.
+        </p>
+        <p>
+          <strong>Personal-Capacity Disclaimer:</strong> Published independently
+          in a personal capacity; all views, code, and analyses are the
+          author&rsquo;s own.
+        </p>
+        <p>
+          <strong>Privacy &amp; Licensing:</strong> All individual beneficiary
+          names and personal identifiers were removed from agricultural subsidy
+          records in compliance with UK GDPR. Code is licensed under the MIT
+          License; text, figures, and PDFs are licensed under CC BY 4.0.
+          Underlying public-sector datasets retain their original Open
+          Government Licence (OGL v3.0) and ODbL terms. This page uses zero
+          cookies and zero trackers.
+        </p>
+      </div>
+    </footer>
+
+    <div
+      id="lightbox"
+      class="lightbox"
+      role="dialog"
+      aria-modal="true"
+      aria-label="Enlarged chart"
+    >
+      <img id="lightbox-img" src="" alt="" />
+      <div id="lightbox-caption" class="lightbox-caption"></div>
+    </div>
+
+    <script>
+      (function () {
+        var bar = document.getElementById("progress-bar");
+        window.addEventListener(
+          "scroll",
+          function () {
+            var h = document.documentElement;
+            var max = h.scrollHeight - h.clientHeight;
+            bar.style.width = max > 0 ? (h.scrollTop / max) * 100 + "%" : "0%";
+          },
+          { passive: true },
+        );
+
+        var lb = document.getElementById("lightbox");
+        var lbImg = document.getElementById("lightbox-img");
+        var lbCap = document.getElementById("lightbox-caption");
+
+        document.querySelectorAll("figure img").forEach(function (img) {
+          img.addEventListener("click", function () {
+            lbImg.src = img.src;
+            lbImg.alt = img.alt;
+            var fig = img.closest("figure");
+            var cap = fig ? fig.querySelector("figcaption") : null;
+            lbCap.textContent = cap
+              ? cap.textContent.replace("(Click to enlarge)", "").trim()
+              : img.alt;
+            lb.classList.add("open");
+          });
+        });
+
+        function closeLb() {
+          lb.classList.remove("open");
+        }
+        lb.addEventListener("click", closeLb);
+        document.addEventListener("keydown", function (e) {
+          if (e.key === "Escape") closeLb();
+        });
+      })();
+    </script>
+  </body>
+</html>

@@ -1,0 +1,54 @@
+dataset,column_name,description,unit,notes
+fluoroprobe,site_name,Friendly monitoring location name,NA,
+fluoroprobe,station_code,Numeric station identifier (from location code),NA,Derived from location_id_code
+fluoroprobe,sample_datetime,Sample timestamp from source,ISO8601 datetime,
+fluoroprobe,sample_month,Month name derived from sample date,NA,Derived from sample date
+fluoroprobe,conc_green_algae,Green algae concentration,ug/l,
+fluoroprobe,conc_bluegreen,Blue-green algae concentration,ug/l,
+fluoroprobe,conc_diatoms,Diatoms concentration,ug/l,
+fluoroprobe,conc_cryptophyta,Cryptophytes concentration,ug/l,
+fluoroprobe,conc_planktothrix_rub,Planktothrix rubescens concentration,ug/l,
+fluoroprobe,conc_yellow_substances,Yellow substances concentration,ug/l,
+fluoroprobe,total_chlorophyll_a_conc,Total chlorophyll-a concentration,ug/l,
+fluoroprobe,transmission_pct,FluoroProbe transmission,%,
+fluoroprobe,temp_sample,Temperature at sampling,degC,
+water_chemistry,station_code,Numeric station identifier (from location code),NA,Derived from location_id_code
+water_chemistry,site_name,Friendly monitoring location name,NA,
+water_chemistry,sample_date,Sampling date,ISO8601 date,Date cast from sample timestamp
+water_chemistry,sample_datetime,Sampling timestamp,ISO8601 datetime,
+water_chemistry,temp,Temperature,degC,
+water_chemistry,temp_qualifier,Qualifier for temp value,NA,"Allowed values: <, >, blank"
+water_chemistry,ph,pH value,PH UNITS,
+water_chemistry,ph_qualifier,Qualifier for pH,NA,"Allowed values: <, >, blank"
+water_chemistry,conductivity,Conductivity,US/CM,
+water_chemistry,conductivity_qualifier,Qualifier for conductivity,NA,"Allowed values: <, >, blank"
+water_chemistry,dissolved_oxygen,Dissolved oxygen,mg/l,
+water_chemistry,dissolved_oxygen_qualifier,Qualifier for dissolved oxygen,NA,"Allowed values: <, >, blank"
+water_chemistry,dissolved_oxygen_pct_sat,Dissolved oxygen percent saturation,SATN,
+water_chemistry,dissolved_oxygen_pct_sat_qualifier,Qualifier for percent saturation,NA,"Allowed values: <, >, blank"
+water_chemistry,bod,Biochemical oxygen demand,mg/l,
+water_chemistry,bod_qualifier,Qualifier for BOD,NA,"Allowed values: <, >, blank"
+water_chemistry,nh4_n,Ammonia total (as N),mg/l,
+water_chemistry,nh4_n_qualifier,Qualifier for nh4_n,NA,"Allowed values: <, >, blank"
+water_chemistry,suspended_solids,Suspended solids,mg/l,
+water_chemistry,suspended_solids_qualifier,Qualifier for suspended solids,NA,"Allowed values: <, >, blank"
+water_chemistry,total_phosphorus_tp,Total phosphorus (TP),mg/l,
+water_chemistry,total_phosphorus_tp_qualifier,Qualifier for TP,NA,"Allowed values: <, >, blank"
+water_chemistry,soluble_reactive_phosphorus_srp,Soluble reactive phosphorus (SRP),mg/l,
+water_chemistry,soluble_reactive_phosphorus_srp_qualifier,Qualifier for SRP,NA,"Allowed values: <, >, blank"
+water_chemistry,total_oxidised_nitrogen_ton,Total oxidised nitrogen,mg/l,
+water_chemistry,total_oxidised_nitrogen_ton_qualifier,Qualifier for TON,NA,"Allowed values: <, >, blank"
+water_chemistry,nitrite_no2_n,Nitrite,mg/l,
+water_chemistry,nitrite_no2_n_qualifier,Qualifier for nitrite,NA,"Allowed values: <, >, blank"
+water_chemistry,nitrate_no3_n,Nitrate,mg/l,
+water_chemistry,nitrate_no3_n_qualifier,Qualifier for nitrate,NA,"Allowed values: <, >, blank"
+water_chemistry,alkalinity_total,Alkalinity,mg/l,
+water_chemistry,alkalinity_total_qualifier,Qualifier for alkalinity,NA,"Allowed values: <, >, blank"
+water_chemistry,colour_after_045um_filter,Colour after 0.45um filter,HAZEN,
+water_chemistry,colour_after_045um_filter_qualifier,Qualifier for colour,NA,"Allowed values: <, >, blank"
+water_chemistry,chlorophyll_a,Chlorophyll-a,ug/l,
+water_chemistry,chlorophyll_a_qualifier,Qualifier for chlorophyll-a,NA,"Allowed values: <, >, blank"
+water_chemistry,total_nitrogen_tn,Total nitrogen,mg/l,
+water_chemistry,total_nitrogen_tn_qualifier,Qualifier for total nitrogen,NA,"Allowed values: <, >, blank"
+water_chemistry,chloride,Chloride,mg/l,
+water_chemistry,chloride_qualifier,Qualifier for chloride,NA,"Allowed values: <, >, blank"

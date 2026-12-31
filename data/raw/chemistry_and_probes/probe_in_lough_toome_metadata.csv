@@ -1,0 +1,2 @@
+﻿OBJECTID,Probe Reference ID,Probe Owner,Probe Make,Probe Model,Probe Location,X Coordinates,Y Coordinates,Telemetered,Upload Intervals,Commissioned Date,Metrics Collected,Status,Serial Number,GlobalID,x2,y2
+12,L1284,Northern Ireland Environment Agency,In-Situ,AquaTROLL 800,Toome,298770,390590,Y,15 mins,2026-01-16,"Temperature, Dissolved Oxygen Saturation, Specific Conductivity, Turbidity, Blue-Green Algae (Phycocyanin)",Active,1205130,9d0fadac-cf51-436f-9fb0-90e8209b44f4,298770.7406,390590.044299999

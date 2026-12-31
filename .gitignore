@@ -1,0 +1,64 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Pytest / Caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual Environments
+.env
+.venv
+env/
+venv/
+ENV/
+
+# LaTeX build artifacts
+latex/.latexmkrc
+latex/*.aux
+latex/*.log
+latex/*.toc
+latex/*.out
+latex/*.bbl
+latex/*.blg
+latex/*.synctex.gz
+latex/*.fdb_latexmk
+latex/*.fls
+latex/*.run.xml
+latex/*.bcf
+latex/*.nav
+latex/*.snm
+latex/*.vrb
+
+# macOS / OS files
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Editor directories
+.idea/
+.vscode/
+*.swp
+*~
+
+# Local-only OPSEC / workstation leak-check patterns (never commit)
+.opsec_patterns
+
+# Excluded oversized (>100 MB), third-party PDF, and unreferenced bulk raw files
+# See DATA_LICENCES.md for official OpenDataNI / DAERA / NRFA download instructions.
+data/raw/**/*.pdf
+data/raw/**/*.zip
+data/raw/spatial_catchment/*_network_contribution1.geojson
+data/raw/spatial_catchment/*_network_contribution1.csv
+data/raw/spatial_catchment/surface_water_bodies_status0151.geojson
+data/raw/chemistry_and_probes/probe_*_metrics.csv
+data/raw/tributary_chemistry_historical/daera_river_chemistry_*.csv
+latex/

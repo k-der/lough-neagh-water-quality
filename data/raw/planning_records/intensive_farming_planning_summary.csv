@@ -1,0 +1,43 @@
+Council_Authority,Category,Status,Application_Count
+Antrim and Newtownabbey,Anaerobic Digester / Biogas, ,9
+Antrim and Newtownabbey,Anaerobic Digester / Biogas,Approved,11
+Antrim and Newtownabbey,Anaerobic Digester / Biogas,Withdrawn,1
+Antrim and Newtownabbey,Poultry / Broiler Unit, ,11
+Antrim and Newtownabbey,Poultry / Broiler Unit,Approved,5
+Antrim and Newtownabbey,Poultry / Broiler Unit,Refused,2
+Antrim and Newtownabbey,Slurry Infrastructure, ,6
+Antrim and Newtownabbey,Slurry Infrastructure,Approved,3
+"Armagh, Banbridge and Craigavon",Anaerobic Digester / Biogas, ,27
+"Armagh, Banbridge and Craigavon",Anaerobic Digester / Biogas,Approved,14
+"Armagh, Banbridge and Craigavon",Anaerobic Digester / Biogas,Refused,2
+"Armagh, Banbridge and Craigavon",Anaerobic Digester / Biogas,Withdrawn,1
+"Armagh, Banbridge and Craigavon",Poultry / Broiler Unit, ,44
+"Armagh, Banbridge and Craigavon",Poultry / Broiler Unit,Approved,15
+"Armagh, Banbridge and Craigavon",Poultry / Broiler Unit,Refused,3
+"Armagh, Banbridge and Craigavon",Poultry / Broiler Unit,Withdrawn,1
+"Armagh, Banbridge and Craigavon",Poultry / Broiler Unit & Anaerobic Digester / Biogas, ,1
+"Armagh, Banbridge and Craigavon",Poultry / Broiler Unit & Anaerobic Digester / Biogas,Approved,3
+"Armagh, Banbridge and Craigavon",Slurry Infrastructure, ,29
+"Armagh, Banbridge and Craigavon",Slurry Infrastructure,Approved,12
+"Armagh, Banbridge and Craigavon",Slurry Infrastructure,Withdrawn,5
+"Armagh, Banbridge and Craigavon",Slurry Infrastructure & Anaerobic Digester / Biogas, ,9
+"Armagh, Banbridge and Craigavon",Slurry Infrastructure & Anaerobic Digester / Biogas,Approved,1
+Mid Ulster,Anaerobic Digester / Biogas, ,5
+Mid Ulster,Anaerobic Digester / Biogas,Approved,17
+Mid Ulster,Anaerobic Digester / Biogas,Withdrawn,1
+Mid Ulster,Poultry / Broiler Unit, ,81
+Mid Ulster,Poultry / Broiler Unit,Approved,38
+Mid Ulster,Poultry / Broiler Unit & Anaerobic Digester / Biogas,Approved,1
+Mid Ulster,Poultry / Broiler Unit & Slurry Infrastructure, ,3
+Mid Ulster,Poultry / Broiler Unit & Slurry Infrastructure,Approved,2
+Mid Ulster,Poultry / Broiler Unit & Slurry Infrastructure & Anaerobic Digester / Biogas,Approved,1
+Mid Ulster,Slurry Infrastructure, ,11
+Mid Ulster,Slurry Infrastructure,Approved,7
+Mid and East Antrim,Anaerobic Digester / Biogas, ,2
+Mid and East Antrim,Anaerobic Digester / Biogas,Approved,19
+Mid and East Antrim,Anaerobic Digester / Biogas,Withdrawn,1
+Mid and East Antrim,Poultry / Broiler Unit, ,19
+Mid and East Antrim,Poultry / Broiler Unit,Approved,11
+Mid and East Antrim,Poultry / Broiler Unit,Refused,2
+Mid and East Antrim,Slurry Infrastructure, ,2
+Mid and East Antrim,Slurry Infrastructure,Approved,4

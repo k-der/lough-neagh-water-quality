@@ -1,0 +1,7 @@
+PrimaryBasin,Samples_N,Overall_Beta_Slope,Overall_Alpha_Intercept,Overall_R_Squared,Overall_P_Value,Baseflow_Beta_Slope_Q_lt_Q80,Baseflow_P_Value,HighFlow_Beta_Slope,HighFlow_P_Value,Load_Scaling_Exponent_b,Load_P_Value,Hydrodynamic_Regime,Source_Mechanism_Diagnostic
+Ballinderry,643,-0.0812,-2.3549,0.0098,0.012179,-1.6334,2.4248e-06,0.1509,0.013423,0.9188,8.2163e-116,Storm Flushing / Agricultural Enrichment (beta > 0 during spates),Diffuse Agricultural Dominance
+Main,676,-0.1305,-2.488,0.0203,0.00020469,0.3126,0.18684,-0.0774,0.24518,0.8695,1.8479e-97,Chemostatic Mobilisation (Diffuse catchment reserve),Diffuse Agricultural Dominance
+Blackwater,981,-0.1668,-1.8143,0.0557,6.9405e-14,-0.4747,0.0050079,0.0237,0.58803,0.8332,1.0982e-194,Storm Flushing / Agricultural Enrichment (beta > 0 during spates),Diffuse Agricultural Dominance
+Moyola,577,-0.1889,-2.7312,0.0347,6.757e-06,-0.6889,0.056758,0.109,0.17332,0.8111,1.982e-65,Storm Flushing / Agricultural Enrichment (beta > 0 during spates),Diffuse Agricultural Dominance
+Upper Bann,883,-0.2413,-2.0042,0.0771,4.2079e-17,-0.3904,0.051732,0.0919,0.11331,0.7587,2.4371e-117,Storm Flushing / Agricultural Enrichment (beta > 0 during spates),Diffuse Agricultural Dominance
+Six Mile Water,570,-0.2846,-1.8774,0.1324,2.8043e-19,-0.015,0.93546,-0.0658,0.26904,0.7154,2.7085e-85,Partial Dilution with Strong Diffuse Resupply,Diffuse Agricultural Dominance

@@ -1,0 +1,2 @@
+﻿OBJECTID,Probe Reference ID,Probe Owner,Probe Make,Probe Model,Probe Location,X Coordinates,Y Coordinates,Telemetered,Upload Intervals,Commissioned Date,Metrics Collected,Status,Serial Number,GlobalID,x2,y2
+11,L1279,Northern Ireland Environment Agency,In-Situ,AquaTROLL 800,Washing Bay,292706,364824,Y,15 mins,2026-02-02,"Temperature, Dissolved Oxygen Saturation, Specific Conductivity, Turbidity, Blue-Green Algae (Phycocyanin)",Active,1205663,96139780-fcc2-4c64-beff-04e3fc765d61,292657.0466,364808.5701

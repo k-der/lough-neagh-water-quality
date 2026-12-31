@@ -1,0 +1,5 @@
+Model_Variant,N,T_crit_C,Steepness_k,Asymptote_L_RFU,R_squared,Interpretation
+Raw Unsmoothed Daily Buoy Series,633,14.59,1.87,2.12,0.292,Baseline daily fit; ~71% variance reflects daily wind advection & surface scum mixing
+7-Day Rolling Mean (Wind-Noise Filtered),629,15.5,20.0,2.21,0.373,Steepness k=20.00 hit upper optimisation bound (step-like transition); filtering synoptic wind-mixing fluctuations raises explained variance while preserving T_crit
+90th-Percentile Upper Envelope (0.5 C Bins),34,14.49,3.21,5.08,0.835,Temperature tightly constrains peak bloom capacity ceiling; calm late-summer conditions approach ceiling
+Warm-Regime (>=14.45 C) Wind Spearman rho=+0.085 (p=0.1751); Radiation rho=-0.406 (p<0.0001),258,14.45,,,,Negative radiation rho (-0.406) reflects seasonal late-summer confounding: blooms peak in Aug-Sep (mean 3.25-4.60 RFU) as solar irradiance declines from June solstice highs (18.5 to 10.2 MJ/m2)

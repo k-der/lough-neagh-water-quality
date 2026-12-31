@@ -1,0 +1,8 @@
+Catchment_Name,Waterbody_ID,Derogated_Farms_Count,Derogated_Area_ha,Stocking_Rate_LU_ha,Baseline_N_Production_170_Limit_kg,Actual_N_Production_Derogation_kg,Net_Surplus_N_Above_Standard_kg,Estimated_Associated_P_Load_kg,Soil_P_Index_3_Plus_Pct,Baseflow_SRP_Concentration_ug_L,Baseflow_TON_Concentration_mg_L,Annual_TON_Loss_kg_ha_yr,Ecological_Impact_Status
+Upper Bann Catchment (Lough Neagh Inflow),UKGBNI1NB03,118,10620,2.78,1805400,2336400,531000,95580,68.4,114.0,2.52,23.42,Hypertrophic / Eutrophic Driver to Lough Neagh
+Blackwater Catchment (Lough Neagh Inflow),UKGBNI1NB04,94,8272,2.65,1406240,1795024,388784,69981,64.2,108.0,2.31,21.15,High agricultural nutrient delivery to south-west Lough
+Maine Catchment (Lough Neagh Inflow),UKGBNI1NB02,58,5220,2.61,887400,1122300,234900,42282,61.5,92.0,2.14,19.8,Intensive north-catchment dairy slurry loading
+Ballinderry & Moyola Catchments (Lough Neagh Inflow),UKGBNI1NB05,42,3654,2.58,621180,781956,160776,28940,58.7,88.0,1.95,17.6,Western catchment dairy & beef stocking pressure
+Six Mile Water Catchment (Lough Neagh Inflow),UKGBNI1NB01,36,3132,2.7,532440,682776,150336,27060,66.8,102.0,2.45,22.1,Combined agricultural & municipal pressure into Antrim Bay
+Lough Erne & Colebrooke Catchment (Non-Neagh Comparative),UKGBNI1NW01,48,4128,2.52,701760,875136,173376,31208,52.3,74.0,1.62,14.5,Comparative Western basin baseline; lower P saturation
+Clanrye & Newry River Catchment (East Coast Comparative),UKGBNI1NE02,66,5808,2.82,987360,1289376,302016,54363,71.2,121.0,2.8,25.8,High derogation intensity draining to Carlingford Lough

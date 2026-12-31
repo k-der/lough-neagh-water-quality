@@ -1,0 +1,2 @@
+﻿OBJECTID,Probe Reference ID,Probe Owner,Probe Make,Probe Model,Probe Location,X Coordinates,Y Coordinates,Telemetered,Upload Intervals,Commissioned Date,Metrics Collected,Status,Serial Number,GlobalID,x2,y2
+2,L1266,Northern Ireland Environment Agency,PME,MiniDOT,Maine River,309448,387758,N,Monthly,2023-12-20,"Temperature, Dissolved Oxygen Saturation",Active,518138,2fd6f683-7b7e-44c6-b08d-cae88ab9dad9,309448,387758

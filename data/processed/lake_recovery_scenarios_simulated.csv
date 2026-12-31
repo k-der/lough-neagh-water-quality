@@ -1,0 +1,205 @@
+Year,Years_Elapsed,Scenario_Key,Scenario_Name,Load_Reduction_Pct,Sediment_Inactivation_Pct,External_Load_Tonnes_yr,Internal_Sediment_Release_Tonnes_yr,Mobile_Sediment_P_Tonnes,Lake_TP_ug_L,Lake_SRP_est_ug_L,WFD_Target_35_Achieved
+2025,0,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,360.1,20000.0,140.0,91.0,No
+2026,1,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,355.4,19739.9,139.6,90.7,No
+2027,2,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,350.8,19487.1,138.9,90.3,No
+2028,3,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,346.4,19240.9,138.2,89.8,No
+2029,4,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,342.1,19001.1,137.4,89.3,No
+2030,5,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,337.9,18767.5,136.7,88.9,No
+2031,6,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,333.8,18539.8,136.0,88.4,No
+2032,7,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,329.8,18318.1,135.3,88.0,No
+2033,8,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,325.9,18102.0,134.7,87.5,No
+2034,9,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,322.1,17891.5,134.1,87.1,No
+2035,10,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,318.4,17686.5,133.4,86.7,No
+2036,11,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,314.8,17486.7,132.8,86.3,No
+2037,12,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,311.3,17292.0,132.2,85.9,No
+2038,13,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,307.9,17102.4,131.6,85.6,No
+2039,14,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,304.6,16917.7,131.1,85.2,No
+2040,15,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,301.3,16737.7,130.5,84.8,No
+2041,16,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,298.2,16562.3,130.0,84.5,No
+2042,17,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,295.1,16391.5,129.5,84.2,No
+2043,18,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,292.1,16225.0,129.0,83.8,No
+2044,19,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,289.2,16062.9,128.5,83.5,No
+2045,20,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,286.3,15904.9,128.0,83.2,No
+2046,21,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,283.6,15751.0,127.5,82.9,No
+2047,22,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,280.9,15601.1,127.1,82.6,No
+2048,23,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,278.2,15455.0,126.6,82.3,No
+2049,24,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,275.7,15312.7,126.2,82.0,No
+2050,25,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,273.2,15174.0,125.8,81.8,No
+2051,26,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,270.8,15039.0,125.4,81.5,No
+2052,27,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,268.4,14907.4,125.0,81.2,No
+2053,28,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,266.1,14779.1,124.6,81.0,No
+2054,29,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,263.8,14654.2,124.2,80.7,No
+2055,30,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,261.6,14532.5,123.8,80.5,No
+2056,31,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,259.5,14414.0,123.5,80.3,No
+2057,32,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,257.4,14298.5,123.1,80.0,No
+2058,33,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,255.4,14185.9,122.8,79.8,No
+2059,34,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,253.4,14076.3,122.4,79.6,No
+2060,35,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,251.5,13969.5,122.1,79.4,No
+2061,36,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,249.6,13865.4,121.8,79.2,No
+2062,37,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,247.8,13764.1,121.5,79.0,No
+2063,38,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,246.0,13665.3,121.2,78.8,No
+2064,39,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,244.3,13569.1,120.9,78.6,No
+2065,40,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,242.6,13475.3,120.6,78.4,No
+2066,41,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,241.0,13384.0,120.3,78.2,No
+2067,42,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,239.4,13295.0,120.1,78.0,No
+2068,43,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,237.8,13208.3,119.8,77.9,No
+2069,44,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,236.3,13123.9,119.5,77.7,No
+2070,45,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,234.8,13041.6,119.3,77.5,No
+2071,46,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,233.4,12961.4,119.0,77.4,No
+2072,47,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,231.9,12883.3,118.8,77.2,No
+2073,48,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,230.6,12807.3,118.6,77.1,No
+2074,49,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,229.2,12733.1,118.3,76.9,No
+2075,50,Scenario_A,Scenario A: Business-as-Usual (0% Cut),0.0,0.0,480.7,227.9,12660.9,118.1,76.8,No
+2025,0,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,360.1,20000.0,140.0,91.0,No
+2026,1,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,355.0,19719.9,129.8,84.3,No
+2027,2,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,349.9,19432.5,127.2,82.7,No
+2028,3,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,344.8,19150.0,126.0,81.9,No
+2029,4,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,339.8,18874.2,125.1,81.3,No
+2030,5,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,335.0,18605.5,124.3,80.8,No
+2031,6,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,330.3,18343.7,123.5,80.3,No
+2032,7,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,325.7,18088.6,122.7,79.8,No
+2033,8,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,321.2,17840.1,122.0,79.3,No
+2034,9,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,316.8,17598.0,121.2,78.8,No
+2035,10,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,312.6,17362.2,120.5,78.3,No
+2036,11,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,308.4,17132.4,119.8,77.9,No
+2037,12,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,304.4,16908.5,119.1,77.4,No
+2038,13,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,300.5,16690.4,118.5,77.0,No
+2039,14,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,296.7,16477.9,117.8,76.6,No
+2040,15,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,292.9,16270.9,117.2,76.2,No
+2041,16,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,289.3,16069.2,116.6,75.8,No
+2042,17,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,285.8,15872.7,116.0,75.4,No
+2043,18,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,282.3,15681.3,115.4,75.0,No
+2044,19,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,279.0,15494.8,114.8,74.6,No
+2045,20,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,275.7,15313.1,114.3,74.3,No
+2046,21,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,272.5,15136.1,113.7,73.9,No
+2047,22,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,269.4,14963.6,113.2,73.6,No
+2048,23,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,266.4,14795.6,112.7,73.2,No
+2049,24,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,263.4,14631.9,112.2,72.9,No
+2050,25,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,260.6,14472.4,111.7,72.6,No
+2051,26,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,257.8,14317.0,111.2,72.3,No
+2052,27,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,255.0,14165.7,110.8,72.0,No
+2053,28,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,252.4,14018.2,110.3,71.7,No
+2054,29,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,249.8,13874.5,109.9,71.4,No
+2055,30,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,247.3,13734.6,109.5,71.1,No
+2056,31,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,244.8,13598.2,109.0,70.9,No
+2057,32,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,242.4,13465.3,108.6,70.6,No
+2058,33,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,240.1,13335.9,108.2,70.4,No
+2059,34,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,237.8,13209.8,107.9,70.1,No
+2060,35,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,235.6,13087.0,107.5,69.9,No
+2061,36,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,233.5,12967.3,107.1,69.6,No
+2062,37,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,231.4,12850.7,106.8,69.4,No
+2063,38,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,229.3,12737.1,106.4,69.2,No
+2064,39,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,227.3,12626.4,106.1,69.0,No
+2065,40,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,225.4,12518.6,105.8,68.7,No
+2066,41,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,223.5,12413.5,105.4,68.5,No
+2067,42,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,221.6,12311.2,105.1,68.3,No
+2068,43,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,219.8,12211.5,104.8,68.1,No
+2069,44,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,218.1,12114.3,104.5,67.9,No
+2070,45,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,216.4,12019.7,104.2,67.8,No
+2071,46,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,214.7,11927.5,104.0,67.6,No
+2072,47,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,213.1,11837.7,103.7,67.4,No
+2073,48,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,211.5,11750.2,103.4,67.2,No
+2074,49,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,210.0,11664.9,103.2,67.1,No
+2075,50,Scenario_B,Scenario B: Action Plan Baseline (-15% Ext),15.0,0.0,408.6,208.5,11581.8,102.9,66.9,No
+2025,0,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,360.1,20000.0,140.0,91.0,No
+2026,1,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,354.4,19686.4,113.3,73.7,No
+2027,2,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,348.2,19341.5,107.7,70.0,No
+2028,3,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,342.0,18998.4,105.8,68.8,No
+2029,4,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,336.0,18662.8,104.6,68.0,No
+2030,5,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,330.1,18335.6,103.6,67.3,No
+2031,6,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,324.4,18016.9,102.6,66.7,No
+2032,7,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,318.8,17706.3,101.7,66.1,No
+2033,8,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,313.3,17403.7,100.7,65.5,No
+2034,9,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,308.0,17108.9,99.8,64.9,No
+2035,10,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,302.8,16821.7,99.0,64.3,No
+2036,11,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,297.8,16541.9,98.1,63.8,No
+2037,12,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,292.9,16269.3,97.3,63.2,No
+2038,13,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,288.1,16003.7,96.5,62.7,No
+2039,14,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,283.5,15745.0,95.7,62.2,No
+2040,15,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,278.9,15492.9,94.9,61.7,No
+2041,16,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,274.5,15247.3,94.2,61.2,No
+2042,17,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,270.2,15008.1,93.4,60.7,No
+2043,18,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,266.0,14775.0,92.7,60.3,No
+2044,19,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,261.9,14547.9,92.0,59.8,No
+2045,20,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,257.9,14326.7,91.4,59.4,No
+2046,21,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,254.0,14111.1,90.7,59.0,No
+2047,22,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,250.3,13901.1,90.1,58.5,No
+2048,23,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,246.6,13696.5,89.4,58.1,No
+2049,24,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,243.0,13497.2,88.8,57.7,No
+2050,25,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,239.5,13303.0,88.2,57.4,No
+2051,26,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,236.1,13113.8,87.7,57.0,No
+2052,27,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,232.8,12929.5,87.1,56.6,No
+2053,28,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,229.5,12750.0,86.6,56.3,No
+2054,29,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,226.4,12575.0,86.0,55.9,No
+2055,30,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,223.3,12404.6,85.5,55.6,No
+2056,31,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,220.3,12238.6,85.0,55.3,No
+2057,32,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,217.4,12076.8,84.5,54.9,No
+2058,33,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,214.6,11919.2,84.0,54.6,No
+2059,34,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,211.8,11765.7,83.6,54.3,No
+2060,35,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,209.1,11616.1,83.1,54.0,No
+2061,36,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,206.5,11470.3,82.7,53.7,No
+2062,37,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,204.0,11328.4,82.2,53.5,No
+2063,38,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,201.5,11190.0,81.8,53.2,No
+2064,39,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,199.0,11055.3,81.4,52.9,No
+2065,40,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,196.7,10924.0,81.0,52.7,No
+2066,41,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,194.4,10796.1,80.6,52.4,No
+2067,42,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,192.1,10671.5,80.2,52.2,No
+2068,43,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,189.9,10550.0,79.9,51.9,No
+2069,44,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,187.8,10431.8,79.5,51.7,No
+2070,45,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,185.7,10316.5,79.2,51.5,No
+2071,46,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,183.7,10204.3,78.8,51.2,No
+2072,47,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,181.7,10094.9,78.5,51.0,No
+2073,48,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,179.8,9988.3,78.2,50.8,No
+2074,49,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,178.0,9884.5,77.8,50.6,No
+2075,50,Scenario_C,Scenario C: Mandatory Controls (-40% Ext),40.0,0.0,288.4,176.1,9783.4,77.5,50.4,No
+2025,0,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,72.0,20000.0,140.0,91.0,No
+2026,1,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,71.5,19855.7,58.2,37.8,No
+2027,2,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,70.5,19588.1,43.2,28.1,No
+2028,3,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,69.5,19302.8,40.3,26.2,No
+2029,4,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,68.5,19018.8,39.6,25.8,No
+2030,5,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,67.5,18739.5,39.4,25.6,No
+2031,6,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,66.5,18465.6,39.2,25.5,No
+2032,7,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,65.5,18196.9,39.0,25.4,No
+2033,8,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,64.6,17933.5,38.9,25.3,No
+2034,9,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,63.6,17675.1,38.7,25.2,No
+2035,10,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,62.7,17421.8,38.6,25.1,No
+2036,11,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,61.8,17173.5,38.4,25.0,No
+2037,12,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,61.0,16929.9,38.3,24.9,No
+2038,13,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,60.1,16691.1,38.1,24.8,No
+2039,14,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,59.3,16456.9,38.0,24.7,No
+2040,15,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,58.4,16227.3,37.8,24.6,No
+2041,16,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,57.6,16002.1,37.7,24.5,No
+2042,17,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,56.8,15781.3,37.6,24.4,No
+2043,18,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,56.0,15564.8,37.4,24.3,No
+2044,19,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,55.3,15352.6,37.3,24.2,No
+2045,20,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,54.5,15144.4,37.2,24.2,No
+2046,21,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,53.8,14940.3,37.0,24.1,No
+2047,22,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,53.1,14740.1,36.9,24.0,No
+2048,23,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,52.4,14543.9,36.8,23.9,No
+2049,24,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,51.7,14351.4,36.7,23.8,No
+2050,25,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,51.0,14162.7,36.6,23.8,No
+2051,26,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,50.3,13977.7,36.5,23.7,No
+2052,27,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,49.7,13796.2,36.4,23.6,No
+2053,28,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,49.0,13618.3,36.2,23.6,No
+2054,29,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,48.4,13443.9,36.1,23.5,No
+2055,30,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,47.8,13272.8,36.0,23.4,No
+2056,31,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,47.2,13105.0,35.9,23.4,No
+2057,32,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,46.6,12940.6,35.8,23.3,No
+2058,33,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,46.0,12779.3,35.7,23.2,No
+2059,34,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,45.4,12621.1,35.6,23.2,No
+2060,35,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,44.9,12466.0,35.5,23.1,No
+2061,36,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,44.3,12314.0,35.5,23.0,No
+2062,37,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,43.8,12164.9,35.4,23.0,No
+2063,38,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,43.3,12018.7,35.3,22.9,No
+2064,39,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,42.8,11875.3,35.2,22.9,No
+2065,40,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,42.3,11734.7,35.1,22.8,No
+2066,41,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,41.8,11596.9,35.0,22.8,Yes
+2067,42,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,41.3,11461.7,34.9,22.7,Yes
+2068,43,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,40.8,11329.1,34.9,22.7,Yes
+2069,44,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,40.3,11199.2,34.8,22.6,Yes
+2070,45,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,39.9,11071.7,34.7,22.6,Yes
+2071,46,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,39.4,10946.8,34.6,22.5,Yes
+2072,47,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,39.0,10824.2,34.5,22.5,Yes
+2073,48,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,38.5,10704.1,34.5,22.4,Yes
+2074,49,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,38.1,10586.3,34.4,22.4,Yes
+2075,50,Scenario_D,Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,168.2,37.7,10470.7,34.3,22.3,Yes

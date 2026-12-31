@@ -1,0 +1,2 @@
+﻿OBJECTID,Probe Reference ID,Probe Owner,Probe Make,Probe Model,Probe Location,X Coordinates,Y Coordinates,Telemetered,Upload Intervals,Commissioned Date,Metrics Collected,Status,Serial Number,GlobalID,x2,y2
+7,L1278,Northern Ireland Environment Agency,In-Situ,AquaTROLL 600,"Rea's Wood, Antrim",313351,386372,Y,15 mins,2026-02-04,"Temperature, Dissolved Oxygen Saturation, Specific Conductivity, Turbidity, Blue-Green Algae (Phycocyanin)",Active,1201389,f1fefa2b-8e64-4932-b25b-20538174e50b,313351,386372

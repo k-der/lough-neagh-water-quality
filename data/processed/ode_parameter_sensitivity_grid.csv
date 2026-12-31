@@ -1,0 +1,10 @@
+Scenario,External_Cut_Pct,Sediment_Inactivation_Pct,Base_TP_2035_ug_L,Base_TP_2050_ug_L,Base_TP_2075_ug_L,Grid27_TP_2075_Min_ug_L,Grid27_TP_2075_Max_ug_L,Base_WFD_35_Year,Grid27_WFD_Achieved_Count
+"Scenario A: Business-as-Usual (0% Cut, eta=0%)",0.0,0.0,133.4,125.8,118.1,98.0,143.7,Not by 2075,0/27
+"Scenario B: Action Plan Baseline (-15% Ext, eta=0%)",15.0,0.0,120.5,111.7,102.9,85.1,125.4,Not by 2075,0/27
+"Scenario C: Mandatory Controls (-40% Ext, eta=0%)",40.0,0.0,99.0,88.2,77.5,63.5,95.0,Not by 2075,0/27
+Partial Dual C40: -40% Ext + 40% Sediment Inact.,40.0,40.0,79.6,74.0,68.0,56.2,83.8,Not by 2075,0/27
+Partial Dual C60: -40% Ext + 60% Sediment Inact.,40.0,60.0,69.4,66.0,62.2,52.1,76.2,Not by 2075,0/27
+"External-Only Extreme (-65% Ext, eta=0%)",65.0,0.0,77.4,64.8,52.2,41.9,66.9,Not by 2075,0/27
+Partial Dual D40: -65% Ext + 40% Sediment Inact.,65.0,40.0,58.6,51.8,44.6,36.1,55.9,Not by 2075,0/27
+Partial Dual D60: -65% Ext + 60% Sediment Inact.,65.0,60.0,48.7,44.5,39.8,32.7,49.7,Not by 2075,3/27
+Scenario D: Dual Intervention (-65% Ext + 80% Inact.),65.0,80.0,38.6,36.6,34.3,29.0,41.9,2066 (41 yrs),15/27

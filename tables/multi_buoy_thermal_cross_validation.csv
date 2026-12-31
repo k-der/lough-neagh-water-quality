@@ -1,0 +1,4 @@
+Sensor_Platform,Location_Description,Coordinates_or_Reach,Days_Analyzed,Carrying_Capacity_L_RFU,Steepness_k,Thermal_Breakpoint_T_crit_C,SE_T_crit_C,R_Squared,Littoral_Pelagic_Delta_T_Mean_C,Littoral_Pelagic_Delta_T_Max_C
+Reas Wood (East Littoral / Central),East Littoral / Central,"54.673°N, -6.284°W",501,2.93,5.0,14.15,0.23,0.159,-0.58,3.04
+Washing Bay (South-West Basin),South-West Basin,"54.558°N, -6.536°W",457,4.4,0.48,20.0,1.22,0.314,-0.58,3.04
+Toome (North Outflow Basin),North Outflow Basin,"54.755°N, -6.463°W",441,2.56,2.7,14.52,0.24,0.213,-0.58,3.04

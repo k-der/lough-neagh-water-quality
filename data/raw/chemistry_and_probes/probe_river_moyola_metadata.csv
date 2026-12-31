@@ -1,0 +1,2 @@
+﻿OBJECTID,Probe Reference ID,Probe Owner,Probe Make,Probe Model,Probe Location,X Coordinates,Y Coordinates,Telemetered,Upload Intervals,Commissioned Date,Metrics Collected,Status,Serial Number,GlobalID,x2,y2
+3,L1048,Northern Ireland Environment Agency,PME,MiniDOT,Moyola River,295738,389359,N,Monthly,2023-12-20,"Temperature, Dissolved Oxygen Saturation",Active,907744,b7c767a7-108b-4b20-bbfb-2e46072dbc56,295738,389358.9999

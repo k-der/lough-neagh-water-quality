@@ -1,0 +1,7 @@
+Capture_Date,Sentinel_File,NDVI_Mean,NDVI_P95,Fraction_NDVI_Above_0_40_pct,Concurrent_Air_Temp_Mean_C,Concurrent_Buoy_Water_Temp_C,Concurrent_Buoy_BGA_PC_RFU,Concurrent_Buoy_DO_Sat_pct,Concurrent_Wind_Max_ms
+2021-08-25,sentinel2_2021_2021-08-25_bloom_ndvi.tif,0.3901,0.5789,50.56,17.6,,,,4.56
+2022-08-13,sentinel2_2022_2022-08-13_bloom_ndvi.tif,0.4509,0.5517,79.3,19.8,,,,3.21
+2023-09-04,sentinel2_2023_2023-09-04_bloom_ndvi.tif,0.4229,0.6477,54.9,17.4,,,,2.83
+2024-09-06,sentinel2_2024_2024-09-06_bloom_ndvi.tif,0.4765,0.5625,90.17,17.6,,,,5.95
+2025-07-13,sentinel2_2025_2025-07-13_bloom_ndvi.tif,0.4491,0.6456,65.78,20.9,21.027677226270367,0.19598669001535204,107.80882487577551,6.73
+2026-07-08,sentinel2_2026_2026-07-08_bloom_ndvi.tif,0.4873,0.6398,84.21,18.9,20.11484282811483,2.896888731047511,106.91805782318117,4.02

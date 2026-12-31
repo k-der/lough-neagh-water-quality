@@ -1,0 +1,916 @@
+{
+  "availability": "Unknown",
+  "boundingBoxes": [
+    {
+      "westBoundLongitude": -14.28,
+      "eastBoundLongitude": 5.8903,
+      "southBoundLatitude": 49.5,
+      "northBoundLatitude": 60.95,
+      "bounds": "{\"type\": \"Feature\",      \"properties\": {},      \"geometry\": {        \"type\": \"Polygon\",        \"coordinates\": [[[-14.28, 49.5], [-14.28, 60.95], [5.8903, 60.95], [5.8903, 49.5], [-14.28, 49.5]]]      }}",
+      "coordinates": "[[[-14.28, 49.5], [-14.28, 60.95], [5.8903, 60.95], [5.8903, 49.5], [-14.28, 49.5]]]"
+    }
+  ],
+  "contactPoints": [
+    {
+      "organisationName": "UK Environmental Change Network",
+      "role": "pointOfContact",
+      "email": "ecn@ceh.ac.uk",
+      "address": {
+        "deliveryPoint": "Lancaster Environment Centre, Library Avenue, Bailrigg",
+        "city": "Lancaster",
+        "administrativeArea": "Lancashire",
+        "postalCode": "LA1 4AP",
+        "country": "United Kingdom"
+      },
+      "pointOfContact": "UK Environmental Change Network"
+    }
+  ],
+  "datasetLanguages": [
+    "eng"
+  ],
+  "datasetReferenceDate": {
+    "publicationDate": "2009-07-29"
+  },
+  "description": "The Environmental Change Network (ECN) is the UK's long-term, integrated environmental monitoring and research programme. They collect, analyse and interpret a wide range of long-term data from a network of sites. ECN's physical, chemical and biological datasets - some spanning two decades - are a unique national resource that is improving our understanding of how and why environments change.\n\nThe Environmental Change Network is a partnership between Agri-Food and Biosciences Institute, Biotechnology and Biological Sciences Research Council, Cyfoeth Naturiol Cymru - Natural Resources Wales, Defence Science & Technology Laboratory, Department for Environment, Food and Rural Affairs, Environment Agency, Forestry Commission, Llywodraeth Cymru - Welsh Government, Natural England, Natural Environment Research Council, Northern Ireland Environment Agency, Scottish Environment Protection Agency, Scottish Government and Scottish Natural Heritage.  Data are sent to the ECN Data Centre, where they are checked and made freely available for research, education and other non-commercial purposes.\n\nECN also works with a wide range of other research organisations and takes a lead role in the development of long-term ecosystem research (LTER). ECN is the UK node of the International Long-Term Ecological Research Network (ILTER) and its European regional network (LTER-Europe).",
+  "distributorContacts": [
+    {
+      "organisationName": "NERC EDS Environmental Information Data Centre",
+      "organisationIdentifier": "https://ror.org/04xw4m193",
+      "role": "distributor",
+      "email": "info@eidc.ac.uk"
+    }
+  ],
+  "id": "4971bce4-8a81-4e23-9637-7fcff37c5f21",
+  "incomingCitationCount": 0,
+  "infoLinks": [
+    {
+      "url": "http://www.ecn.ac.uk/",
+      "name": "Website",
+      "description": "Background information regarding the Environmental Change network",
+      "function": "information",
+      "eidcDistribution": false,
+      "type": "OTHER"
+    }
+  ],
+  "inspireThemes": [
+    {
+      "theme": "Environmental Monitoring Facilities",
+      "uri": "http://inspire.ec.europa.eu/theme/ef"
+    }
+  ],
+  "keywordsOther": [
+    {
+      "value": "meteorology"
+    },
+    {
+      "value": "atmospheric nitrogen dioxide chemistry"
+    },
+    {
+      "value": "precipitation chemistry"
+    },
+    {
+      "value": "soil solution chemistry"
+    },
+    {
+      "value": "surface water chemistry"
+    },
+    {
+      "value": "surface water discharge"
+    },
+    {
+      "value": "Vertebrates"
+    },
+    {
+      "value": "bats"
+    },
+    {
+      "value": "birds"
+    },
+    {
+      "value": "rabbites"
+    },
+    {
+      "value": "invertebrates"
+    },
+    {
+      "value": "moths"
+    },
+    {
+      "value": "frogs"
+    },
+    {
+      "value": "butterflies"
+    },
+    {
+      "value": "ground predators"
+    },
+    {
+      "value": "carabid beetles"
+    },
+    {
+      "value": "spittle bugs"
+    },
+    {
+      "value": "land use"
+    },
+    {
+      "value": "phytoplankton"
+    },
+    {
+      "value": "aquatic macrophytes"
+    },
+    {
+      "value": "epithilic diatoms"
+    },
+    {
+      "value": "crustacean zooplankton"
+    },
+    {
+      "value": "macro-invertebrates"
+    },
+    {
+      "value": "long-term monitoring"
+    },
+    {
+      "value": "vegetation"
+    },
+    {
+      "value": "surface water"
+    },
+    {
+      "value": "soils"
+    },
+    {
+      "value": "long-term monitoring"
+    },
+    {
+      "value": "integrated monitoring"
+    },
+    {
+      "value": "LTER"
+    },
+    {
+      "value": "ILTER"
+    },
+    {
+      "value": "Parr section",
+      "uri": "http://onto.nerc.ac.uk/CEHMD/ParrSection"
+    }
+  ],
+  "keywordsPlace": [
+    {
+      "value": "UK"
+    },
+    {
+      "value": "Drayton"
+    },
+    {
+      "value": "Glensaugh"
+    },
+    {
+      "value": "Hillsborough"
+    },
+    {
+      "value": "Moor House - Upper Teesdale"
+    },
+    {
+      "value": "North Wyke"
+    },
+    {
+      "value": "Rothamsted"
+    },
+    {
+      "value": "Sourhope"
+    },
+    {
+      "value": "Wytham"
+    },
+    {
+      "value": "Alice Holt"
+    },
+    {
+      "value": "Yr Wyddfa - Snowdon"
+    },
+    {
+      "value": "Cairngorms"
+    },
+    {
+      "value": "Eden (Cumbria)"
+    },
+    {
+      "value": "Esk"
+    },
+    {
+      "value": "Coquet"
+    },
+    {
+      "value": "Exe"
+    },
+    {
+      "value": "Wye"
+    },
+    {
+      "value": "Lathkill"
+    },
+    {
+      "value": "Cringle"
+    },
+    {
+      "value": "Frome"
+    },
+    {
+      "value": "Bradgate Brook"
+    },
+    {
+      "value": "Bure"
+    },
+    {
+      "value": "Old Lodge"
+    },
+    {
+      "value": "Stinchar"
+    },
+    {
+      "value": "Lower Clyde"
+    },
+    {
+      "value": "Allt a'Mharcaidh"
+    },
+    {
+      "value": "Spey at Fochabers"
+    },
+    {
+      "value": "Tweed at Galafoot"
+    },
+    {
+      "value": "Eden (Fife)"
+    },
+    {
+      "value": "Cree"
+    },
+    {
+      "value": "Faughan"
+    },
+    {
+      "value": "Garvary"
+    },
+    {
+      "value": "Bush"
+    },
+    {
+      "value": "Trout Beck"
+    },
+    {
+      "value": "Coln"
+    },
+    {
+      "value": "Lambourn"
+    },
+    {
+      "value": "Eden (Kent)"
+    },
+    {
+      "value": "Ewe"
+    },
+    {
+      "value": "Birnie Burn"
+    },
+    {
+      "value": "Owenkillew River"
+    },
+    {
+      "value": "Nant Teyrn"
+    },
+    {
+      "value": "Upton Broad"
+    },
+    {
+      "value": "Hickling Broad"
+    },
+    {
+      "value": "Wroxham Broad"
+    },
+    {
+      "value": "Windermere"
+    },
+    {
+      "value": "Esthwaite"
+    },
+    {
+      "value": "Loch Leven"
+    },
+    {
+      "value": "Scoat Tarn"
+    },
+    {
+      "value": "Llyn Llagi"
+    },
+    {
+      "value": "Lochnagar"
+    },
+    {
+      "value": "Loch Lomond"
+    },
+    {
+      "value": "Loch Katrine"
+    },
+    {
+      "value": "Loch Davan"
+    },
+    {
+      "value": "Loch Kinord"
+    },
+    {
+      "value": "Loch Dee"
+    },
+    {
+      "value": "Lough Neagh"
+    },
+    {
+      "value": "Lough Erne"
+    }
+  ],
+  "lineage": "Data are collected according to standardised protocols and are subject to validation ",
+  "metadataDate": "2026-07-24T21:18:55",
+  "notGEMINI": false,
+  "onlineResources": [
+    {
+      "url": "http://www.ecn.ac.uk/",
+      "name": "Website",
+      "description": "Background information regarding the Environmental Change network",
+      "function": "information",
+      "eidcDistribution": false,
+      "type": "OTHER"
+    },
+    {
+      "url": "https://eidc.ac.uk/sites/default/files/browsegraphics/ecn-logo.png",
+      "function": "browseGraphic",
+      "eidcDistribution": false,
+      "type": "OTHER"
+    }
+  ],
+  "publicationDate": "2009-07-29T00:00:00.000Z",
+  "relAll": [
+    {
+      "title": "UK Environmental Change Network (ECN) stream water discharge data: 1993-2015",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/8b58c86b-0c2a-4d48-b25a-7a0141859004",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) bat data: 1993-2015",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/2588ee91-6cbd-4888-86fc-81858d1bf085",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) atmospheric nitrogen chemistry data: 1993-2015",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/baf51776-c2d0-4e57-9cd3-30cd6336d9cf",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) baseline vegetation data: 1991-2000",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/a7b49ac1-24f5-406e-ac8f-3d05fb583e3b",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) moth data: 1992-2015",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/a2a49f47-49b3-46da-a434-bb22e524c5d2",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) stream water chemistry data: 1992-2015",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/fd7ca5ef-460a-463c-ad2b-5ad48bb4e22e",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) Cairngorm spider data 2004-2021 v2",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/6077cd88-ad40-44bd-806a-fa3cebaa29d7",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) frog data: 1994-2015",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/4d8c7dd9-8248-46ca-b988-c1fc38e51581",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) fine grain vegetation data: 1994-2015",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/b98efec8-6de0-4e0c-85dc-fe4cdf01f086",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) rabbit and deer data: 1993-2015",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/0be0aed3-f205-4f1f-a65d-84f8cfd8d50f",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) spittle bug data: 1993-2015",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/aff433be-0869-4393-b765-9e6faad2a12b",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "Environmental Change Network (ECN) monitoring sites",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/813712d4-d162-4ede-aff8-cf1c337bdc27",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) soil solution chemistry data: 1992-2015",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/b330d395-68f2-47f1-8d59-3291dc02923b",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) butterfly data: 1993-2015",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/5aeda581-b4f2-4e51-b1a6-890b6b3403a3",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) bird data: 1995-2015",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/5886c3ba-1fa5-49c0-8da8-40e69a10d2b5",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) meteorology data: 1991-2015",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/fc9bcd1c-e3fc-4c5a-b569-2fe62d40f2f5",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) Cairngorm environmental and phenological data derived from fixed-point repeat photography, 2002-2019",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/8e30cead-700c-425c-841f-74c70659666a",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "Environmental Change Network (ECN) monitoring sites view service",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/b1540d75-bbec-4181-902f-f0b43eeee359",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "service"
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) precipitation chemistry data: 1992-2015",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/18b7c387-037d-4949-98bc-e8db5ef4264c",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) common breeding birds data 1971-2007",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/8582a02c-b28c-45d2-afa1-c1e85fba023d",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) woodland vegetation data: 1993-2014",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/94aef007-634e-42db-bc52-9aae86adbd33",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "Motion-activated camera trap images from the ECN Cairngorm long-term monitoring site, 2010-2022",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/b0c13df5-f606-4bf2-9397-a9c51a7e8d93",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "Environmental Change Network (ECN)  Wytham deer exclosure experiment: 1997-2008",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/3ff83bf2-4864-4a7c-9ec0-df1811a99a71",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) carabid beetle data: 1992-2015",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/8385f864-dd41-410f-b248-028f923cb281",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset"
+    }
+  ],
+  "relHasPart": [
+    {
+      "title": "Motion-activated camera trap images from the ECN Cairngorm long-term monitoring site, 2010-2022",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/b0c13df5-f606-4bf2-9397-a9c51a7e8d93",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-3.86 57.076, -3.86 57.118, -3.8 57.118, -3.8 57.076, -3.86 57.076))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/b0c13df5-f606-4bf2-9397-a9c51a7e8d93",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) Cairngorm spider data 2004-2021 v2",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/6077cd88-ad40-44bd-806a-fa3cebaa29d7",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-3.861 57.075, -3.861 57.118, -3.803 57.118, -3.803 57.075, -3.861 57.075))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/6077cd88-ad40-44bd-806a-fa3cebaa29d7",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) Cairngorm environmental and phenological data derived from fixed-point repeat photography, 2002-2019",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/8e30cead-700c-425c-841f-74c70659666a",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-3.86 57.07, -3.86 57.11, -3.8 57.11, -3.8 57.07, -3.86 57.07))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/8e30cead-700c-425c-841f-74c70659666a",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "Environmental Change Network (ECN)  Wytham deer exclosure experiment: 1997-2008",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/3ff83bf2-4864-4a7c-9ec0-df1811a99a71",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-1.353 51.755, -1.353 51.787, -1.301 51.787, -1.301 51.755, -1.353 51.755))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/3ff83bf2-4864-4a7c-9ec0-df1811a99a71",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) spittle bug data: 1993-2015",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/aff433be-0869-4393-b765-9e6faad2a12b",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-8.648 49.864, -8.648 60.861, 1.768 60.861, 1.768 49.864, -8.648 49.864))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/aff433be-0869-4393-b765-9e6faad2a12b",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) fine grain vegetation data: 1994-2015",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/b98efec8-6de0-4e0c-85dc-fe4cdf01f086",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-8.648 49.864, -8.648 60.861, 1.768 60.861, 1.768 49.864, -8.648 49.864))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/b98efec8-6de0-4e0c-85dc-fe4cdf01f086",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) woodland vegetation data: 1993-2014",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/94aef007-634e-42db-bc52-9aae86adbd33",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-8.648 49.864, -8.648 60.861, 1.768 60.861, 1.768 49.864, -8.648 49.864))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/94aef007-634e-42db-bc52-9aae86adbd33",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) common breeding birds data 1971-2007",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/8582a02c-b28c-45d2-afa1-c1e85fba023d",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-8.648 49.864, -8.648 60.861, 1.768 60.861, 1.768 49.864, -8.648 49.864))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/8582a02c-b28c-45d2-afa1-c1e85fba023d",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) rabbit and deer data: 1993-2015",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/0be0aed3-f205-4f1f-a65d-84f8cfd8d50f",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-8.648 49.864, -8.648 60.861, 1.768 60.861, 1.768 49.864, -8.648 49.864))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/0be0aed3-f205-4f1f-a65d-84f8cfd8d50f",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) stream water chemistry data: 1992-2015",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/fd7ca5ef-460a-463c-ad2b-5ad48bb4e22e",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-8.648 49.864, -8.648 60.861, 1.768 60.861, 1.768 49.864, -8.648 49.864))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/fd7ca5ef-460a-463c-ad2b-5ad48bb4e22e",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) soil solution chemistry data: 1992-2015",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/b330d395-68f2-47f1-8d59-3291dc02923b",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-8.648 49.864, -8.648 60.861, 1.768 60.861, 1.768 49.864, -8.648 49.864))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/b330d395-68f2-47f1-8d59-3291dc02923b",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) atmospheric nitrogen chemistry data: 1993-2015",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/baf51776-c2d0-4e57-9cd3-30cd6336d9cf",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-8.648 49.864, -8.648 60.861, 1.768 60.861, 1.768 49.864, -8.648 49.864))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/baf51776-c2d0-4e57-9cd3-30cd6336d9cf",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) precipitation chemistry data: 1992-2015",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/18b7c387-037d-4949-98bc-e8db5ef4264c",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-8.648 49.864, -8.648 60.861, 1.768 60.861, 1.768 49.864, -8.648 49.864))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/18b7c387-037d-4949-98bc-e8db5ef4264c",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) moth data: 1992-2015",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/a2a49f47-49b3-46da-a434-bb22e524c5d2",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-8.648 49.864, -8.648 60.861, 1.768 60.861, 1.768 49.864, -8.648 49.864))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/a2a49f47-49b3-46da-a434-bb22e524c5d2",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) carabid beetle data: 1992-2015",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/8385f864-dd41-410f-b248-028f923cb281",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-8.648 49.864, -8.648 60.861, 1.768 60.861, 1.768 49.864, -8.648 49.864))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/8385f864-dd41-410f-b248-028f923cb281",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) bird data: 1995-2015",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/5886c3ba-1fa5-49c0-8da8-40e69a10d2b5",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-8.648 49.864, -8.648 60.861, 1.768 60.861, 1.768 49.864, -8.648 49.864))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/5886c3ba-1fa5-49c0-8da8-40e69a10d2b5",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) bat data: 1993-2015",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/2588ee91-6cbd-4888-86fc-81858d1bf085",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-8.648 49.864, -8.648 60.861, 1.768 60.861, 1.768 49.864, -8.648 49.864))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/2588ee91-6cbd-4888-86fc-81858d1bf085",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) butterfly data: 1993-2015",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/5aeda581-b4f2-4e51-b1a6-890b6b3403a3",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-8.648 49.864, -8.648 60.861, 1.768 60.861, 1.768 49.864, -8.648 49.864))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/5aeda581-b4f2-4e51-b1a6-890b6b3403a3",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) frog data: 1994-2015",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/4d8c7dd9-8248-46ca-b988-c1fc38e51581",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-8.648 49.864, -8.648 60.861, 1.768 60.861, 1.768 49.864, -8.648 49.864))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/4d8c7dd9-8248-46ca-b988-c1fc38e51581",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) meteorology data: 1991-2015",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/fc9bcd1c-e3fc-4c5a-b569-2fe62d40f2f5",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-8.648 49.864, -8.648 60.861, 1.768 60.861, 1.768 49.864, -8.648 49.864))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/fc9bcd1c-e3fc-4c5a-b569-2fe62d40f2f5",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) stream water discharge data: 1993-2015",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/8b58c86b-0c2a-4d48-b25a-7a0141859004",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-8.648 49.864, -8.648 60.861, 1.768 60.861, 1.768 49.864, -8.648 49.864))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/8b58c86b-0c2a-4d48-b25a-7a0141859004",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "UK Environmental Change Network (ECN) baseline vegetation data: 1991-2000",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/a7b49ac1-24f5-406e-ac8f-3d05fb583e3b",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-8.648 49.864, -8.648 60.861, 1.768 60.861, 1.768 49.864, -8.648 49.864))",
+      "resourceIdentifiers": [
+        {
+          "code": "10.5285/a7b49ac1-24f5-406e-ac8f-3d05fb583e3b",
+          "codeSpace": "doi"
+        }
+      ]
+    },
+    {
+      "title": "Environmental Change Network (ECN) monitoring sites view service",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/b1540d75-bbec-4181-902f-f0b43eeee359",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "service",
+      "geometry": "POLYGON((-9.08 50.17, -9.08 58.17, 2.63 58.17, 2.63 50.17, -9.08 50.17))"
+    },
+    {
+      "title": "Environmental Change Network (ECN) monitoring sites",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/813712d4-d162-4ede-aff8-cf1c337bdc27",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "dataset",
+      "geometry": "POLYGON((-10 49, -10 59, 5 59, 5 49, -10 49))"
+    }
+  ],
+  "resourceIdentifiers": [
+    {
+      "code": "https://catalogue.ceh.ac.uk/id/4971bce4-8a81-4e23-9637-7fcff37c5f21"
+    }
+  ],
+  "resourceMaintenance": [
+    {
+      "frequencyOfUpdate": "asNeeded"
+    }
+  ],
+  "resourceType": {
+    "value": "aggregate"
+  },
+  "spatialReferenceSystems": [
+    {
+      "code": "http://www.opengis.net/def/crs/EPSG/0/27700",
+      "title": "OSGB 1936 / British National Grid"
+    }
+  ],
+  "spatialRepresentationTypes": [
+    "textTable"
+  ],
+  "title": "Environmental Change Network (ECN) data holdings",
+  "topicCategories": [
+    {
+      "value": "biota",
+      "uri": "http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/biota"
+    },
+    {
+      "value": "climatologyMeteorologyAtmosphere",
+      "uri": "http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/climatologyMeteorologyAtmosphere"
+    },
+    {
+      "value": "environment",
+      "uri": "http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/environment"
+    },
+    {
+      "value": "inlandWaters",
+      "uri": "http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/inlandWaters"
+    }
+  ],
+  "type": "aggregate",
+  "uri": "https://catalogue.ceh.ac.uk/id/4971bce4-8a81-4e23-9637-7fcff37c5f21"
+}

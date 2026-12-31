@@ -1,0 +1,6 @@
+Test_Domain,Statistic_Name,Value,P_Value,Inference
+Multivariate OLS Interrupted Time Series,"Model R^2 (N=35, df=30)",0.7694,< 0.0001,Explains 76.9% of log annual SRP load variance after controlling for flow and API
+Multivariate Chow Test (T_0 = 2013),"F(4, 27)",5.88,0.0016,Significant structural break at T_0 = 2013 after controlling for ln(Q_t) and API_t
+Endogenous QLR Full-Parameter Scan (1996-2019),"Sup-F (k=4, peak year 2012)",6.27,0.0011,"Unconstrained full-parameter Chow scan peaks at 2012, adjacent to 2013 policy transition"
+Endogenous QLR Trend-Kink Scan (1995-2019),"Sup-F (k=1 kink, peak year 2014)",17.62,< 0.001,"Single-kink trend reversal peaks at 2014; post-2013 shift remains significant (t=3.59, p=0.0012)"
+Newey-West HAC Robustness (Post-2013 Slope Shift),SE L=1..5 (0.0185..0.0178),0.0682,0.0012,Post-2013 slope acceleration (+0.0682/yr) remains significant (p < 0.002) across all 1-5 yr HAC lags

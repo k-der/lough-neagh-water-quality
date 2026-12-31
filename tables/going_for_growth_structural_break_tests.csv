@@ -1,0 +1,11 @@
+Indicator,Time_Period,Break_Year,Observations_N,Chow_F_Statistic,Chow_P_Value,Pre_2013_Slope,Post_2013_Slope,Slope_Change_Delta,Structural_Break_Significant_at_05,Analytical_Implication
+NI Dairy Cow Herd (Head),1990-2024,2013,35,9.41,0.00064021,654.6,2688.53,2033.93,Yes (p < 0.05),Accelerated Livestock Expansion (+)
+NI Total Poultry Population (Head),1990-2024,2013,35,1.93,0.16267,281425.5,352346.96,70921.46,No,Accelerated Livestock Expansion (+)
+NI Total Pig Population (Head),1990-2024,2013,35,58.22,3.1812e-11,-16012.02,19981.87,35993.89,Yes (p < 0.05),Accelerated Livestock Expansion (+)
+Lough Neagh Total Inflowing SRP Load (Tonnes/yr),1990-2024,2013,35,4.12,0.025914,-6.37,5.51,11.88,Yes (p < 0.05),Structural Reversal to Growth (+)
+Blackwater Annual SRP Load (Tonnes/yr),1990-2024,2013,35,3.17,0.055737,-0.93,5.37,6.3,Marginal (p < 0.10),Structural Reversal to Growth (+)
+Moyola Annual SRP Load (Tonnes/yr),1990-2024,2013,35,11.57,0.00017678,-1.33,0.3,1.62,Yes (p < 0.05),Structural Reversal to Growth (+)
+Six Mile Water Annual SRP Load (Tonnes/yr),1990-2024,2013,35,9.45,0.00062452,-1.43,0.09,1.52,Yes (p < 0.05),Structural Reversal to Growth (+)
+Ballinderry Annual SRP Load (Tonnes/yr),1990-2024,2013,35,2.2,0.12773,-0.97,0.16,1.13,No,Structural Reversal to Growth (+)
+Upper Bann Annual SRP Load (Tonnes/yr),1990-2024,2013,35,0.54,0.58816,-0.61,0.25,0.87,No,Structural Reversal to Growth (+)
+Main Annual SRP Load (Tonnes/yr),1990-2024,2013,35,3.25,0.052227,-1.09,-0.66,0.44,Marginal (p < 0.10),Structural Reversal to Growth (+)

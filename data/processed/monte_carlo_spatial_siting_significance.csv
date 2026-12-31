@@ -1,0 +1,7 @@
+Spatial_Layer,Sample_N,Buffer_Radius_m,Observed_Proximity_Count,Observed_Proximity_Pct,Synthetic_Mean_Pct,Synthetic_Std_Pct,Synthetic_95th_Pct,Synthetic_Max_Pct,Permutation_P_Value_Excess,Statistical_Interpretation
+"SciMAP Top-Decile Runoff (GRIDCODE>=90, 3 LMAs)",215,100,102,47.44,63.06,3.3,68.37,73.95,1.0,Ubiquitous landscape connectivity: observed matches/below dense terrestrial baseline
+"SciMAP Top-Decile Runoff (GRIDCODE>=90, 3 LMAs)",215,250,201,93.49,94.22,1.58,96.74,99.53,0.7381,Ubiquitous landscape connectivity: observed matches/below dense terrestrial baseline
+"SciMAP Top-Decile Runoff (GRIDCODE>=90, 3 LMAs)",215,500,215,100.0,99.45,0.51,100.0,100.0,0.3055,Ubiquitous landscape connectivity: observed matches/below dense terrestrial baseline
+OSM Named River Channels (Lough Neagh Basin),389,100,7,1.8,3.67,0.95,5.4,8.23,0.9904,No preferential clustering on major riverbanks vs terrestrial baseline
+OSM Named River Channels (Lough Neagh Basin),389,250,21,5.4,8.92,1.46,11.31,15.17,0.9969,No preferential clustering on major riverbanks vs terrestrial baseline
+OSM Named River Channels (Lough Neagh Basin),389,500,56,14.4,17.05,1.91,20.31,24.16,0.9298,No preferential clustering on major riverbanks vs terrestrial baseline

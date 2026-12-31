@@ -1,0 +1,506 @@
+{
+  "accessLimitation": {
+    "value": "registrationRequired",
+    "availability": "Available",
+    "description": "Access to the resource is limited to users who have created a user account or registered with the service providing access to the resource.",
+    "uri": "http://vocab.nerc.ac.uk/collection/N07/current/RACC/"
+  },
+  "authors": [
+    {
+      "familyName": "Rennie",
+      "givenName": "S.",
+      "organisationName": "Centre for Ecology & Hydrology",
+      "organisationIdentifier": "https://ror.org/00pggkr55",
+      "role": "author",
+      "email": "enquiries@ceh.ac.uk",
+      "nameIdentifier": "https://orcid.org/0000-0002-0027-0436",
+      "address": {
+        "deliveryPoint": "Lancaster Environment Centre, Library Avenue, Bailrigg",
+        "city": "Lancaster",
+        "administrativeArea": "Lancashire",
+        "postalCode": "LA1 4AP",
+        "country": "United Kingdom"
+      },
+      "fullName": "Rennie, S."
+    }
+  ],
+  "availability": "Available",
+  "boundingBoxes": [
+    {
+      "westBoundLongitude": -10,
+      "eastBoundLongitude": 5,
+      "southBoundLatitude": 49,
+      "northBoundLatitude": 59,
+      "bounds": "{\"type\": \"Feature\",      \"properties\": {},      \"geometry\": {        \"type\": \"Polygon\",        \"coordinates\": [[[-10, 49], [-10, 59], [5, 59], [5, 49], [-10, 49]]]      }}",
+      "coordinates": "[[[-10, 49], [-10, 59], [5, 59], [5, 49], [-10, 49]]]"
+    }
+  ],
+  "contactPoints": [
+    {
+      "familyName": "Rennie",
+      "givenName": "Sue",
+      "organisationName": "UK Environmental Change Network",
+      "role": "pointOfContact",
+      "email": "ecn@ceh.ac.uk",
+      "address": {
+        "deliveryPoint": "Lancaster Environment Centre, Library Avenue, Bailrigg",
+        "city": "Lancaster",
+        "administrativeArea": "Lancashire",
+        "postalCode": "LA1 4AP",
+        "country": "United Kingdom"
+      },
+      "fullName": "Rennie, S.",
+      "pointOfContact": "UK Environmental Change Network"
+    }
+  ],
+  "custodians": [
+    {
+      "organisationName": "NERC EDS Environmental Information Data Centre",
+      "organisationIdentifier": "https://ror.org/04xw4m193",
+      "role": "custodian",
+      "email": "info@eidc.ac.uk"
+    }
+  ],
+  "datasetLanguages": [
+    "eng"
+  ],
+  "datasetReferenceDate": {
+    "creationDate": "2010-01-01"
+  },
+  "description": "This dataset provides the location details of Environmental Change Network (ECN) sites from which data are collected. There are 12 terrestrial sites and 45 freshwater sites. Sites range from upland to lowland, moor land to chalk grassland, small ponds and streams to large rivers and lakes. ECN is the UK's long-term environmental monitoring programme. A wide range of integrated physical, chemical and biological variables which drive and respond to environmental change are collated, quality controlled and made freely available for scientific research. The data form an important evidence base for UK environmental policy development. ECN is a multi-agency programme sponsored by a consortium of fourteen government departments and agencies. These organisations contribute to the programme through funding either site monitoring and/or network co-ordination activities. These organisations are: Agri-Food and Biosciences Institute, Biotechnology and Biological Sciences Research Council, Cyfoeth Naturiol Cymru - Natural Resources Wales, Defence Science & Technology Laboratory, Department for Environment, Food and Rural Affairs, Environment Agency, Forestry Commission, Llywodraeth Cymru - Welsh Government, Natural England, Natural Environment Research Council, Northern Ireland Environment Agency, Scottish Environment Protection Agency, Scottish Government and Scottish Natural Heritage.",
+  "distributionFormats": [
+    {
+      "name": "Geography Markup Language (gml)",
+      "type": "application/gml+xml",
+      "version": "unknown"
+    },
+    {
+      "name": "Shapefile",
+      "version": "unknown"
+    }
+  ],
+  "distributorContacts": [
+    {
+      "organisationName": "NERC EDS Environmental Information Data Centre",
+      "organisationIdentifier": "https://ror.org/04xw4m193",
+      "role": "distributor",
+      "email": "info@eidc.ac.uk"
+    }
+  ],
+  "id": "813712d4-d162-4ede-aff8-cf1c337bdc27",
+  "incomingCitationCount": 0,
+  "infoLinks": [
+    {
+      "url": "https://data-package.ceh.ac.uk/sd/813712d4-d162-4ede-aff8-cf1c337bdc27.zip",
+      "name": "Supporting documents",
+      "description": "Documents available to assist with re-use of this dataset",
+      "function": "information",
+      "eidcDistribution": false,
+      "type": "OTHER"
+    }
+  ],
+  "inspireThemes": [
+    {
+      "theme": "Environmental Monitoring Facilities",
+      "uri": "http://inspire.ec.europa.eu/theme/ef"
+    }
+  ],
+  "keywordsPlace": [
+    {
+      "value": "Allt a'Mharcaidh",
+      "uri": "https://deims.org/b7f692ef-10b0-432e-ab42-a3e9b764c5cc"
+    },
+    {
+      "value": "Birnie Burn",
+      "uri": "https://deims.org/8747ccf7-52af-4a83-a558-71a768b81a30"
+    },
+    {
+      "value": "Bradgate Brook",
+      "uri": "https://deims.org/b9263e0a-7072-4959-b255-e05d54455834"
+    },
+    {
+      "value": "Alice Holt",
+      "uri": "https://deims.org/d47ec839-5d20-4315-9f88-1e9edbab22e8"
+    },
+    {
+      "value": "Cringle Brook",
+      "uri": "https://deims.org/b1aee838-903a-438f-8d6a-d81b5073849b"
+    },
+    {
+      "value": "Esthwaite Water",
+      "uri": "https://deims.org/892c8613-4a21-40b5-a2e9-1036c63ca31f"
+    },
+    {
+      "value": "Glensaugh",
+      "uri": "https://deims.org/1c4d454d-0c00-49f9-a7fe-3a3e596c3648"
+    },
+    {
+      "value": "Hickling Broad",
+      "uri": "https://deims.org/a8715fd4-6280-4435-a8f1-fda1ddb7eac0"
+    },
+    {
+      "value": "Hillsborough",
+      "uri": "https://deims.org/371c5259-6f38-4aa7-9517-c56f608c62cc"
+    },
+    {
+      "value": "Llyn Llagi",
+      "uri": "https://deims.org/744bfb9e-298d-445e-8ea8-0c392be327d2"
+    },
+    {
+      "value": "Loch Davan",
+      "uri": "https://deims.org/7e685712-5b3f-40e2-86fa-14125260efa1"
+    },
+    {
+      "value": "Loch Dee",
+      "uri": "https://deims.org/609ac1a8-a655-444a-8feb-e71d5099e293"
+    },
+    {
+      "value": "Loch Katrine",
+      "uri": "https://deims.org/65014264-cb25-408c-94c7-f6b57acc3b5d"
+    },
+    {
+      "value": "Loch Kinord",
+      "uri": "https://deims.org/9fa171d2-5a24-40d3-9c06-b3f9e9d0f270"
+    },
+    {
+      "value": "Loch Lomond",
+      "uri": "https://deims.org/21a1f523-f232-4523-a72c-491cdbce1d57"
+    },
+    {
+      "value": "Lochnagar",
+      "uri": "https://deims.org/9d80adab-698e-4d8a-a1ab-a37cb54d7fba"
+    },
+    {
+      "value": "Lower Lough Erne",
+      "uri": "https://deims.org/177075bb-c0bb-40f2-81f7-b0a25bf029bd"
+    },
+    {
+      "value": "Lough Neagh",
+      "uri": "https://deims.org/a7f8c0f4-e90f-4fa1-bbba-2daadeaf7a8c"
+    },
+    {
+      "value": "Lower River Clyde",
+      "uri": "https://deims.org/fcdaea9d-886b-4109-8093-9e76b47d4305"
+    },
+    {
+      "value": "Nant Teyrn",
+      "uri": "https://deims.org/11dbfa58-3951-4e9a-b2e0-1d5d4fbfe8b3"
+    },
+    {
+      "value": "North Wyke",
+      "uri": "https://deims.org/4fbe4bf9-e342-4412-8f0c-c75aff08a8ca"
+    },
+    {
+      "value": "Old Lodge",
+      "uri": "https://deims.org/49066ab8-0e7e-437e-9b17-de4d65e378ae"
+    },
+    {
+      "value": "Owenkillew River",
+      "uri": "https://deims.org/6f5c2088-c16b-4c3b-8a0a-ceac7ac7ceff"
+    },
+    {
+      "value": "River Bure",
+      "uri": "https://deims.org/3b7e3af6-779c-4441-b9b6-94c06e7e197a"
+    },
+    {
+      "value": "River Bush",
+      "uri": "https://deims.org/427c0c96-2835-4538-be1a-4b2c484bf00d"
+    },
+    {
+      "value": "River Coln",
+      "uri": "https://deims.org/7acc389f-6262-417f-bd45-d38810d45ff5"
+    },
+    {
+      "value": "River Coquet",
+      "uri": "https://deims.org/e6cdc394-033f-481b-815f-b0b95d3e43c1"
+    },
+    {
+      "value": "River Cree",
+      "uri": "https://deims.org/f31c8242-7355-4d50-aee3-276fb7c1381d"
+    },
+    {
+      "value": "River Eden (Cumbria)",
+      "uri": "https://deims.org/237d419d-ae65-4132-a07b-83727e52c751"
+    },
+    {
+      "value": "River Eden (Fife)",
+      "uri": "https://deims.org/2bea9b9a-fcd5-4890-971c-99717be1175e"
+    },
+    {
+      "value": "River Eden (Kent)",
+      "uri": "https://deims.org/ddfc3f5e-8f0c-45eb-81f1-e75f5a9a693f"
+    },
+    {
+      "value": "River Esk",
+      "uri": "https://deims.org/0ce75f99-bd31-4188-b646-b89d23aea4f0"
+    },
+    {
+      "value": "River Ewe",
+      "uri": "https://deims.org/92053541-f60e-456d-88f6-39e5bd50615f"
+    },
+    {
+      "value": "River Exe",
+      "uri": "https://deims.org/b8e9402a-10bc-4892-b03d-1e85fc925c99"
+    },
+    {
+      "value": "River Faughan",
+      "uri": "https://deims.org/6c1649ab-476b-40f9-a8fe-28e8bba3b15f"
+    },
+    {
+      "value": "River Frome",
+      "uri": "https://deims.org/b623d509-112f-4166-8f2d-12d77d6be2c2"
+    },
+    {
+      "value": "River Garvary",
+      "uri": "https://deims.org/48752f7d-1553-4815-8784-67f90585b69d"
+    },
+    {
+      "value": "River Lambourn",
+      "uri": "https://deims.org/1f9511d8-d7da-4fe4-be32-4ceae9e9660e"
+    },
+    {
+      "value": "River Lathkill",
+      "uri": "https://deims.org/d3cf4bce-5245-4786-935a-3862fe8b2b11"
+    },
+    {
+      "value": "River Spey at Fochabers",
+      "uri": "https://deims.org/ba32773a-3ea9-425a-bfb5-5f2c7f49cbd2"
+    },
+    {
+      "value": "River Stinchar",
+      "uri": "https://deims.org/31d91695-2f60-4cc4-aa75-efa5d520423d"
+    },
+    {
+      "value": "River Tweed",
+      "uri": "https://deims.org/895b290c-9e0c-43de-a2e6-508104a0f2e6"
+    },
+    {
+      "value": "River Wye",
+      "uri": "https://deims.org/8621ae64-cacb-4aeb-a32c-848b98141075"
+    },
+    {
+      "value": "Rothamsted",
+      "uri": "https://deims.org/cb340d4c-e6e5-465a-b0cb-d6c613fa5541"
+    },
+    {
+      "value": "Scoat Tarn",
+      "uri": "https://deims.org/790d6278-7631-4597-8cb1-8862e5e9d212"
+    },
+    {
+      "value": "Sourhope",
+      "uri": "https://deims.org/125d4667-0fae-418d-88ff-7d9930809d12"
+    },
+    {
+      "value": "Upton Broad",
+      "uri": "https://deims.org/4d1122a3-4f61-418c-b6de-6f95bba32fba"
+    },
+    {
+      "value": "Windermere",
+      "uri": "https://deims.org/2b4ed6fa-ce83-4a75-af65-2cfa497ff5ba"
+    },
+    {
+      "value": "Loch Leven",
+      "uri": "https://deims.org/fa7f524d-a414-4f91-8e18-16d57192fc0c"
+    },
+    {
+      "value": "Wroxham Broad",
+      "uri": "https://deims.org/1803f937-7e3c-40e0-9b37-582b42793fec"
+    },
+    {
+      "value": "Moor House - Upper Teesdale",
+      "uri": "https://deims.org/bf78c96f-0763-4b31-b1a6-6eccef19edd1"
+    },
+    {
+      "value": "Trout Beck",
+      "uri": "https://deims.org/d767988a-34ab-4051-ac72-fe7204ffbe6f"
+    },
+    {
+      "value": "Porton Down",
+      "uri": "https://deims.org/0f05a86f-0f7a-4b81-8268-6818a6064428"
+    },
+    {
+      "value": "Wytham",
+      "uri": "https://deims.org/16dcd0c3-a114-412c-9f01-8c1af292ba69"
+    },
+    {
+      "value": "Cairngorms National Park LTSER",
+      "uri": "https://deims.org/1b94503d-285c-4028-a3db-bc78e31dea07"
+    },
+    {
+      "value": "Plynlimon",
+      "uri": "https://deims.org/6d47f4ca-8621-49a4-8240-3021429d1db5"
+    },
+    {
+      "value": "Conwy",
+      "uri": "https://deims.org/2eac4a5e-c339-47cf-9371-8f2b0cd8f175"
+    },
+    {
+      "value": "Yr Wyddfa/Snowdon",
+      "uri": "https://deims.org/8b5da977-eed8-459f-b663-f3835aa0b356"
+    },
+    {
+      "value": "Cairngorms",
+      "uri": "https://deims.org/5a04fee1-42aa-47e9-abfc-043a3eda12ac"
+    },
+    {
+      "value": "Burnsmuir and the Cairngorms LTSER platform",
+      "uri": "https://deims.org/7cca1b16-8bd7-40ab-b5a1-0e8ef03c40c2"
+    },
+    {
+      "value": "Whim Bog",
+      "uri": "https://deims.org/c80eaaac-411f-4e8f-a2c8-5ee7797576db"
+    }
+  ],
+  "keywordsTheme": [
+    {
+      "value": "Environmental survey",
+      "uri": "http://onto.nerc.ac.uk/CEHMD/topic/7"
+    }
+  ],
+  "licences": [
+    {
+      "value": "Licence terms and conditions apply ",
+      "code": "license",
+      "uri": "https://eidc.ac.uk/licences/ecn/plain"
+    }
+  ],
+  "lineage": "These data are derived from a GIS. Location information has been confirmed by site contacts. ",
+  "metadataDate": "2026-07-25T08:35:50",
+  "notGEMINI": false,
+  "onlineResources": [
+    {
+      "url": "https://data-package.ceh.ac.uk/data/813712d4-d162-4ede-aff8-cf1c337bdc27",
+      "name": "Download the data",
+      "description": "Download a copy of this data",
+      "function": "download",
+      "eidcDistribution": true,
+      "type": "OTHER"
+    },
+    {
+      "url": "https://data-package.ceh.ac.uk/sd/813712d4-d162-4ede-aff8-cf1c337bdc27.zip",
+      "name": "Supporting documents",
+      "description": "Documents available to assist with re-use of this dataset",
+      "function": "information",
+      "eidcDistribution": false,
+      "type": "OTHER"
+    },
+    {
+      "url": "https://catalogue.ceh.ac.uk/maps/b1540d75-bbec-4181-902f-f0b43eeee359?request=getCapabilities&service=WMS&",
+      "name": "Web Map Service (WMS)",
+      "description": "A web map service exists for this dataset",
+      "eidcDistribution": false,
+      "type": "WMS_GET_CAPABILITIES"
+    }
+  ],
+  "publishers": [
+    {
+      "organisationName": "NERC Environmental Information Data Centre",
+      "organisationIdentifier": "https://ror.org/04xw4m193",
+      "role": "publisher",
+      "email": "info@eidc.ac.uk"
+    }
+  ],
+  "relAll": [
+    {
+      "title": "Environmental Change Network (ECN) monitoring sites view service",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/b1540d75-bbec-4181-902f-f0b43eeee359",
+      "rel": "http://purl.org/dc/terms/requires",
+      "associationType": "service"
+    },
+    {
+      "title": "Environmental Change Network (ECN) data holdings",
+      "publicationStatus": "published",
+      "href": "https://catalogue.ceh.ac.uk/id/4971bce4-8a81-4e23-9637-7fcff37c5f21",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "aggregate"
+    }
+  ],
+  "relIsRequiredBy": [
+    {
+      "title": "Environmental Change Network (ECN) monitoring sites view service",
+      "publicationStatus": "published",
+      "availability": "Available",
+      "href": "https://catalogue.ceh.ac.uk/id/b1540d75-bbec-4181-902f-f0b43eeee359",
+      "rel": "http://purl.org/dc/terms/requires",
+      "associationType": "service",
+      "geometry": "POLYGON((-9.08 50.17, -9.08 58.17, 2.63 58.17, 2.63 50.17, -9.08 50.17))"
+    }
+  ],
+  "relPartOf": [
+    {
+      "title": "Environmental Change Network (ECN) data holdings",
+      "publicationStatus": "published",
+      "availability": "Unknown",
+      "href": "https://catalogue.ceh.ac.uk/id/4971bce4-8a81-4e23-9637-7fcff37c5f21",
+      "rel": "http://purl.org/dc/terms/isPartOf",
+      "associationType": "aggregate",
+      "geometry": "POLYGON((-14.28 49.5, -14.28 60.95, 5.8903 60.95, 5.8903 49.5, -14.28 49.5))"
+    }
+  ],
+  "relationships": [
+    {
+      "relation": "http://purl.org/dc/terms/isPartOf",
+      "target": "4971bce4-8a81-4e23-9637-7fcff37c5f21"
+    }
+  ],
+  "resourceIdentifiers": [
+    {
+      "code": "https://catalogue.ceh.ac.uk/id/813712d4-d162-4ede-aff8-cf1c337bdc27"
+    }
+  ],
+  "resourceMaintenance": [
+    {
+      "frequencyOfUpdate": "unknown"
+    }
+  ],
+  "resourceType": {
+    "value": "dataset"
+  },
+  "spatialReferenceSystems": [
+    {
+      "code": "http://www.opengis.net/def/crs/EPSG/0/27700",
+      "title": "OSGB 1936 / British National Grid"
+    }
+  ],
+  "spatialRepresentationTypes": [
+    "vector"
+  ],
+  "spatialResolutions": [
+    {
+      "distance": "5",
+      "uom": "urn:ogc:def:uom:EPSG::9001"
+    }
+  ],
+  "supplemental": [
+    {
+      "name": "ECN Website",
+      "url": "http://www.ecn.ac.uk/",
+      "function": "website"
+    }
+  ],
+  "temporalExtents": [
+    {
+      "begin": "1994-02-01"
+    }
+  ],
+  "title": "Environmental Change Network (ECN) monitoring sites",
+  "topicCategories": [
+    {
+      "value": "environment",
+      "uri": "http://inspire.ec.europa.eu/metadata-codelist/TopicCategory/environment"
+    }
+  ],
+  "topics": [
+    "http://onto.nerc.ac.uk/CEHMD/topic/7"
+  ],
+  "type": "dataset",
+  "uri": "https://catalogue.ceh.ac.uk/id/813712d4-d162-4ede-aff8-cf1c337bdc27",
+  "useConstraints": [
+    {
+      "value": "Licence terms and conditions apply ",
+      "code": "license",
+      "uri": "https://eidc.ac.uk/licences/ecn/plain"
+    }
+  ]
+}

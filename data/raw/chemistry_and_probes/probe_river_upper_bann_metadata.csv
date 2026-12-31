@@ -1,0 +1,2 @@
+﻿OBJECTID,Probe Reference ID,Probe Owner,Probe Make,Probe Model,Probe Location,X Coordinates,Y Coordinates,Telemetered,Upload Intervals,Commissioned Date,Metrics Collected,Status,Serial Number,GlobalID,x2,y2
+6,L1233,Northern Ireland Environment Agency,PME,MiniDOT,Upper Bann River,301217,354487,N,Monthly,2023-12-21,"Temperature, Dissolved Oxygen Saturation",Active,620711,682629ce-96a3-4b03-8128-a8ecf9d91c08,301217,354487

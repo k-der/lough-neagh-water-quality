@@ -1,0 +1,2 @@
+﻿OBJECTID,Probe Reference ID,Probe Owner,Probe Make,Probe Model,Probe Location,X Coordinates,Y Coordinates,Telemetered,Upload Intervals,Commissioned Date,Metrics Collected,Status,Serial Number,GlobalID,x2,y2
+1,L1090,Northern Ireland Environment Agency,PME,MiniDOT,Six Mile River,314517,386658,N,Monthly,2023-12-20,"Temperature, Dissolved Oxygen Saturation",Active,161586,99bf47ba-22c5-471a-a836-2b11d948ea57,314517,386658

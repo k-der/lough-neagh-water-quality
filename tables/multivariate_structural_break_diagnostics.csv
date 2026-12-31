@@ -1,0 +1,6 @@
+Parameter,Beta_Estimate,HAC_SE_Lag1,HAC_SE_Lag2,HAC_SE_Lag3,HAC_SE_Lag4,HAC_SE_Lag5,t_stat_Lag3,p_value_Lag3,Econometric_Interpretation
+Intercept (beta_0),0.7888,0.5517,0.5419,0.4974,0.485,0.4895,1.59,0.1233,Baseline log-load constant
+Pre-2013 Trend t (beta_1),-0.0378,0.0052,0.0052,0.0048,0.0041,0.0037,-7.93,< 0.0001,Pre-2013 hydrologically adjusted trend (-3.78%/yr)
+Discharge Elasticity ln(Q_t) (beta_2),1.161,0.1881,0.1966,0.1987,0.2055,0.2137,5.84,< 0.0001,Super-linear scaling of fluvial SRP mass export with river flow
+Antecedent Soil Moisture API_t (beta_3),0.0004,0.0026,0.0028,0.003,0.0031,0.0032,0.13,0.8995,Non-significant once total annual discharge ln(Q_t) is controlled
+Post-2013 Slope Shift t_post (delta_2),0.0682,0.0185,0.0191,0.019,0.0187,0.0178,3.59,0.0012,Post-2013 net trend shifts to +3.04%/yr

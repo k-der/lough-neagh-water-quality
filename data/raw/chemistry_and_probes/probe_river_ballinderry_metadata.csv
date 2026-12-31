@@ -1,0 +1,2 @@
+﻿OBJECTID,Probe Reference ID,Probe Owner,Probe Make,Probe Model,Probe Location,X Coordinates,Y Coordinates,Telemetered,Upload Intervals,Commissioned Date,Metrics Collected,Status,Serial Number,GlobalID,x2,y2
+4,L1047,Northern Ireland Environment Agency,PME,MiniDOT,Ballinderry River,294676,380503,N,Monthly,2023-12-20,"Temperature, Dissolved Oxygen Saturation",Active,875189,5a844aa6-ee06-4967-bdae-9b5ec20944ef,294658.3042,380537.8671

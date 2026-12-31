@@ -1,0 +1,2 @@
+﻿OBJECTID,Probe Reference ID,Probe Owner,Probe Make,Probe Model,Probe Location,X Coordinates,Y Coordinates,Telemetered,Upload Intervals,Commissioned Date,Metrics Collected,Status,Serial Number,GlobalID,x2,y2
+5,L1182,Northern Ireland Environment Agency,PME,MiniDOT,Blackwater River,292194,363547,N,Monthly,2023-12-21,"Temperature, Dissolved Oxygen Saturation",Active,304639,55a437bc-a91c-42e2-b883-4397d86403a5,292194,363547

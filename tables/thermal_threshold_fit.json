@@ -1,0 +1,10 @@
+{
+  "model_type": "3-Parameter Logistic Thermal Response",
+  "formula": "BGA_PC(T) = L / (1 + exp(-k * (T - T_crit)))",
+  "carrying_capacity_L": 2.1478614005431864,
+  "steepness_k": 2.0344732585724397,
+  "thermal_breakpoint_T_crit_C": 14.44581469105582,
+  "r_squared": 0.26317262646922257,
+  "observations_count": 512,
+  "empirical_finding": "Epilimnetic water temperature exceeding 14.45 \u00b0C acts as an operational trigger for exponential cyanobacteria proliferation."
+}
