@@ -6,6 +6,7 @@ authors:
 title: "A Data-Driven and Computational Architecture for Catchment-Scale Water Quality Systems: Integrating Heterogeneous Time-Series, Geospatial Repositories, and Dynamic ODE Models in the Lough Neagh Basin"
 version: "1.0.0"
 date-released: 2027-01-01
+doi: 10.5281/zenodo.25842700
 license: "MIT"
 keywords:
   - "catchment-scale data architecture"
