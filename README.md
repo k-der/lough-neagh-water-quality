@@ -31,14 +31,14 @@ Every summer from 2023 through 2026, Lough Neagh, the largest freshwater lake in
 
 To separate evidence from speculation, this project integrates **16 official public data domains** spanning 35 years of discrete river water chemistry (1990–2024), daily NRFA river flow gauges, DAERA agricultural censuses (1990–2024), anonymised CAP subsidy records (2022–2025), statutory planning logs (2016–2024), NIEA pollution records (2011–2024), NI Water storm overflow logs, late 2024–2026 automated lake buoy telemetry, Copernicus Sentinel-2 satellite imagery (2021–2026), and 2024–2026 statutory audits.
 
-### Choose Your Version
+## Choose Your Version
 
-| Document                                 | Written For                                        |       Length       | File                                                                                               |
-| :--------------------------------------- | :------------------------------------------------- | :----------------: | :------------------------------------------------------------------------------------------------- |
-| **1. Public Web Page (GitHub Pages)**    | General public, journalists, local representatives |     5-min read     | [`docs/index.html`](docs/index.html)                                                               |
-| **2. Executive Briefing**                | Busy readers, councillors, MLAs, media             | **4 pages (PDF)**  | [`outputs/Executive_Briefing_Lough_Neagh.pdf`](outputs/Executive_Briefing_Lough_Neagh.pdf)         |
-| **3. Full Technical Report (v1.0)**      | Scientists, auditors, engineers, hydrologists      | **48 pages (PDF)** | [`outputs/Lough_Neagh_Technical_Report_v1.0.pdf`](outputs/Lough_Neagh_Technical_Report_v1.0.pdf)   |
-| **4. Academic Research Preprint (v1.0)** | Peer reviewers and academic researchers            | **40 pages (PDF)** | [`outputs/Lough_Neagh_Research_Preprint_v1.0.pdf`](outputs/Lough_Neagh_Research_Preprint_v1.0.pdf) |
+| Document | Focus | Length | File |
+| :--- | :--- | :--- | :--- |
+| **1. Public Web Page (GitHub Pages)** | Interactive overview with key figures and downloads | 5-min read | `docs/index.html` |
+| **2. Executive Briefing** | High-level summary of findings and recovery timelines | 4 pages (PDF) | `outputs/Executive_Briefing_Lough_Neagh.pdf` |
+| **3. Full Technical Report (v1.0)** | Complete methodology, data audit, and analytical diagnostics | 48 pages (PDF) | `outputs/Lough_Neagh_Technical_Report_v1.0.pdf` |
+| **4. Academic Research Preprint (v1.0)** | Formal manuscript structured for peer review | 40 pages (PDF) | `outputs/Lough_Neagh_Research_Preprint_v1.0.pdf` |
 
 ---
 
