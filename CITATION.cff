@@ -1,12 +1,22 @@
 cff-version: 1.2.0
-message: "If you use this open-source dataset, codebase, or technical report, please cite it as below."
+message: "If you use this open-source dataset, codebase, or working preprint, please cite it using the metadata below."
 authors:
   - family-names: "Kerr"
     given-names: "Dermot"
+    orcid: "https://orcid.org/0000-0002-5077-0658"
 title: "A Data-Driven and Computational Architecture for Catchment-Scale Water Quality Systems: Integrating Heterogeneous Time-Series, Geospatial Repositories, and Dynamic ODE Models in the Lough Neagh Basin"
 version: "1.0.0"
 date-released: 2027-01-01
 doi: 10.5281/zenodo.25842700
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25842700"
+    description: "Zenodo v1.0 Code and Data Archive"
+  - type: doi
+    value: "10.5281/zenodo.25868893"
+    description: "Zenodo v1.0 Standalone Research Preprint (PDF)"
+url: "https://k-der.github.io/lough-neagh-water-quality/"
+repository-code: "https://github.com/k-der/lough-neagh-water-quality"
 license: "MIT"
 keywords:
   - "catchment-scale data architecture"

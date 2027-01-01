@@ -1,10 +1,11 @@
 # Lough Neagh Water Quality (1990–2026): A Synthesis of Public Environmental Data
 
 **Working Preprint (Version 1.0, January 2027)**  
-**Author:** Dr Dermot Kerr  
+**Author:** Dr Dermot Kerr ([ORCID: 0000-0002-5077-0658](https://orcid.org/0000-0002-5077-0658))  
 _Published independently in a personal capacity; all views, code, and analyses are the author's own._
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25842700.svg)](https://doi.org/10.5281/zenodo.25842700)
+[![Preprint DOI](https://img.shields.io/badge/Preprint%20DOI-10.5281%2Fzenodo.25868893-0e3446.svg)](https://doi.org/10.5281/zenodo.25868893)
+[![Code & Data DOI](https://img.shields.io/badge/Code%20%26%20Data%20DOI-10.5281%2Fzenodo.25842700-17696d.svg)](https://doi.org/10.5281/zenodo.25842700)
 [![Web Page](https://img.shields.io/badge/GitHub%20Pages-Live%20Summary-17696d.svg)](https://k-der.github.io/lough-neagh-water-quality/)
 [![CI](https://github.com/k-der/lough-neagh-water-quality/actions/workflows/ci.yml/badge.svg)](https://github.com/k-der/lough-neagh-water-quality/actions/workflows/ci.yml)
 [![License: CC BY 4.0](https://img.shields.io/badge/Text%20License-CC%20BY%204.0-lightgrey.svg)](LICENSE-CONTENT.md)
@@ -41,7 +42,7 @@ To separate evidence from speculation, this project integrates **16 official pub
 | **1. Public Web Page (GitHub Pages)** | Interactive overview with key figures and downloads | 5-min read | [k-der.github.io/lough-neagh-water-quality](https://k-der.github.io/lough-neagh-water-quality/) |
 | **2. Executive Briefing** | High-level summary of findings and recovery timelines | 4 pages (PDF) | `outputs/Executive_Briefing_Lough_Neagh.pdf` |
 | **3. Full Technical Report (v1.0)** | Complete methodology, data audit, and analytical diagnostics | 48 pages (PDF) | `outputs/Lough_Neagh_Technical_Report_v1.0.pdf` |
-| **4. Academic Research Preprint (v1.0)** | Formal manuscript structured for peer review | 40 pages (PDF) | `outputs/Lough_Neagh_Research_Preprint_v1.0.pdf` |
+| **4. Academic Research Preprint (v1.0)** | Formal manuscript structured for peer review ([DOI: 10.5281/zenodo.25868893](https://doi.org/10.5281/zenodo.25868893)) | 40 pages (PDF) | `outputs/Lough_Neagh_Research_Preprint_v1.0.pdf` |
 
 ---
 
