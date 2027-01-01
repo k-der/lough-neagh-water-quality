@@ -5,7 +5,9 @@
 _Published independently in a personal capacity; all views, code, and analyses are the author's own._
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25842700.svg)](https://doi.org/10.5281/zenodo.25842700)
-[![License: CC BY 4.0](https://img.shields.io/badge/Text%20License-CC%20BY%204.0-lightgrey.svg)](LICENSE)
+[![Web Page](https://img.shields.io/badge/GitHub%20Pages-Live%20Summary-17696d.svg)](https://k-der.github.io/lough-neagh-water-quality/)
+[![CI](https://github.com/k-der/lough-neagh-water-quality/actions/workflows/ci.yml/badge.svg)](https://github.com/k-der/lough-neagh-water-quality/actions/workflows/ci.yml)
+[![License: CC BY 4.0](https://img.shields.io/badge/Text%20License-CC%20BY%204.0-lightgrey.svg)](LICENSE-CONTENT.md)
 [![License: MIT](https://img.shields.io/badge/Code%20License-MIT-blue.svg)](LICENSE)
 
 ---
@@ -36,7 +38,7 @@ To separate evidence from speculation, this project integrates **16 official pub
 
 | Document | Focus | Length | File |
 | :--- | :--- | :--- | :--- |
-| **1. Public Web Page (GitHub Pages)** | Interactive overview with key figures and downloads | 5-min read | [View Web Page](https://k-der.github.io/lough-neagh-water-quality/) |
+| **1. Public Web Page (GitHub Pages)** | Interactive overview with key figures and downloads | 5-min read | [k-der.github.io/lough-neagh-water-quality](https://k-der.github.io/lough-neagh-water-quality/) |
 | **2. Executive Briefing** | High-level summary of findings and recovery timelines | 4 pages (PDF) | `outputs/Executive_Briefing_Lough_Neagh.pdf` |
 | **3. Full Technical Report (v1.0)** | Complete methodology, data audit, and analytical diagnostics | 48 pages (PDF) | `outputs/Lough_Neagh_Technical_Report_v1.0.pdf` |
 | **4. Academic Research Preprint (v1.0)** | Formal manuscript structured for peer review | 40 pages (PDF) | `outputs/Lough_Neagh_Research_Preprint_v1.0.pdf` |
@@ -77,7 +79,8 @@ github_release/
 ├── Makefile           # Orchestrated pipeline (make data/models/figures/pages/strip-meta/test)
 ├── DATA_LICENCES.md   # Full dataset licence matrix, GDPR statement & fetch guide
 ├── CITATION.cff       # GitHub / arXiv citation metadata
-├── LICENSE            # MIT (code) & CC BY 4.0 (text, figures, PDFs)
+├── LICENSE            # MIT license (software code)
+├── LICENSE-CONTENT.md # CC BY 4.0 license (text, figures, PDFs, derived tables)
 ├── requirements.txt   # Pinned Python dependencies
 └── environment.yml    # Conda environment specification
 ```
@@ -103,4 +106,4 @@ make test        # Run all 18 pytest integrity & numerical checks
 
 - **UK GDPR Compliance:** All personal beneficiary names and farm ID codes were stripped from CAP subsidy records; statutory planning records contain zero applicant names, phone numbers, or email addresses.
 - **Metadata Stripping:** `scripts/08_strip_metadata.py` strips local paths, timestamps, compiler/tool identifiers, XMP streams, and PNG textual chunks from all PDFs and figures.
-- **Licences:** Code under [MIT License](LICENSE); text, figures, and PDFs under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); third-party datasets under OGL v3.0 / ODbL 1.0 / Copernicus Open Access (see [`DATA_LICENCES.md`](DATA_LICENCES.md)).
+- **Licences:** Code under [MIT License](LICENSE); text, figures, and PDFs under [CC BY 4.0](LICENSE-CONTENT.md); third-party datasets under OGL v3.0 / ODbL 1.0 / Copernicus Open Access (see [`DATA_LICENCES.md`](DATA_LICENCES.md)).

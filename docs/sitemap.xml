@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://k-der.github.io/lough-neagh-water-quality/</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://k-der.github.io/lough-neagh-water-quality/downloads/Executive_Briefing_Lough_Neagh.pdf</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://k-der.github.io/lough-neagh-water-quality/downloads/Lough_Neagh_Technical_Report_v1.0.pdf</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://k-der.github.io/lough-neagh-water-quality/downloads/Lough_Neagh_Research_Preprint_v1.0.pdf</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.9</priority>
+  </url>
+  <url>
+    <loc>https://k-der.github.io/lough-neagh-water-quality/downloads/Lough_Neagh_OSINT_Article_writeas.md</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.7</priority>
+  </url>
+</urlset>

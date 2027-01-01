@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://k-der.github.io/lough-neagh-water-quality/sitemap.xml
