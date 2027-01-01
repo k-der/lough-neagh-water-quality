@@ -36,7 +36,7 @@ To separate evidence from speculation, this project integrates **16 official pub
 
 | Document | Focus | Length | File |
 | :--- | :--- | :--- | :--- |
-| **1. Public Web Page (GitHub Pages)** | Interactive overview with key figures and downloads | 5-min read | `docs/index.html` |
+| **1. Public Web Page (GitHub Pages)** | Interactive overview with key figures and downloads | 5-min read | `https://k-der.github.io/lough-neagh-water-quality/` |
 | **2. Executive Briefing** | High-level summary of findings and recovery timelines | 4 pages (PDF) | `outputs/Executive_Briefing_Lough_Neagh.pdf` |
 | **3. Full Technical Report (v1.0)** | Complete methodology, data audit, and analytical diagnostics | 48 pages (PDF) | `outputs/Lough_Neagh_Technical_Report_v1.0.pdf` |
 | **4. Academic Research Preprint (v1.0)** | Formal manuscript structured for peer review | 40 pages (PDF) | `outputs/Lough_Neagh_Research_Preprint_v1.0.pdf` |
